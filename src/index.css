@@ -665,3 +665,37 @@ html:not(.dark) .bg-zinc-100 { background-color: #EAF3E6; }
 .bg-\[\#C9A84C\] { background-color: #177245; color: #FFFFFF; }
 .text-\[\#C9A84C\] { color: #177245; }
 .border-\[\#C9A84C\] { border-color: #177245; }
+
+
+/* Thin, elegant typography + lightweight hero dachshund */
+body{font-family:Inter,ui-sans-system,system-ui,-apple-system,'Segoe UI',sans-serif;font-weight:400;letter-spacing:-.011em;line-height:1.75;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4,h5,h6{font-family:Poppins,Inter,ui-sans-system,system-ui,sans-serif;font-weight:500;letter-spacing:-.032em;line-height:1.16;text-wrap:balance}
+h1{font-weight:500}h2{font-weight:500}h3,h4{font-weight:550;letter-spacing:-.022em}
+p,li{font-weight:400;line-height:1.82;letter-spacing:-.006em}
+p+p{margin-top:1.05em}
+strong,b{font-weight:600}
+a,button{font-weight:500;letter-spacing:.002em}
+.font-black,.font-extrabold{font-weight:600!important}
+.font-bold{font-weight:600!important}
+.font-semibold{font-weight:550!important}
+.font-medium{font-weight:500!important}
+.font-light{font-weight:300!important}
+.tracking-tight{letter-spacing:-.03em!important}
+.uppercase{letter-spacing:.14em}
+section{scroll-margin-top:5.5rem}
+.hero-dog{position:absolute;left:clamp(1rem,4vw,3.5rem);bottom:1.15rem;width:106px;z-index:25;pointer-events:none;opacity:.96;filter:drop-shadow(0 8px 10px rgb(23 53 42/.16));animation:hero-dog-walk 18s linear infinite;will-change:transform}
+.hero-dog svg{display:block;width:100%;height:auto;overflow:visible}
+.dog-bob{animation:dog-bob .38s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
+.dog-leg{transform-box:fill-box;transform-origin:50% 8%;animation:dog-leg .38s ease-in-out infinite alternate}
+.dog-leg-b{animation-delay:-.19s}
+.dog-tail{transform-box:fill-box;transform-origin:92% 88%;animation:dog-tail .32s ease-in-out infinite alternate}
+.dog-ear{transform-box:fill-box;transform-origin:50% 8%;animation:dog-ear .38s ease-in-out infinite alternate}
+.dog-tongue{transform-box:fill-box;transform-origin:50% 0;animation:dog-tongue .34s ease-in-out infinite alternate}
+@keyframes hero-dog-walk{0%{transform:translateX(0) scaleX(1)}45%{transform:translateX(min(42vw,540px)) scaleX(1)}50%{transform:translateX(min(42vw,540px)) scaleX(-1)}95%{transform:translateX(0) scaleX(-1)}100%{transform:translateX(0) scaleX(1)}}
+@keyframes dog-bob{from{transform:translateY(0) rotate(-.7deg)}to{transform:translateY(-2.4px) rotate(.7deg)}}
+@keyframes dog-leg{from{transform:rotate(19deg)}to{transform:rotate(-19deg)}}
+@keyframes dog-tail{from{transform:rotate(-9deg)}to{transform:rotate(15deg)}}
+@keyframes dog-ear{from{transform:rotate(-4deg)}to{transform:rotate(6deg)}}
+@keyframes dog-tongue{from{transform:scaleY(.86) rotate(-2deg)}to{transform:scaleY(1.14) rotate(2deg)}}
+@media(max-width:640px){.hero-dog{width:78px;bottom:.8rem}h1,h2{letter-spacing:-.026em}}
+@media(prefers-reduced-motion:reduce){.hero-dog,.dog-bob,.dog-leg,.dog-tail,.dog-ear,.dog-tongue{animation:none!important}}
