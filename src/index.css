@@ -699,3 +699,5 @@ section{scroll-margin-top:5.5rem}
 @keyframes dog-tongue{from{transform:scaleY(.86) rotate(-2deg)}to{transform:scaleY(1.14) rotate(2deg)}}
 @media(max-width:640px){.hero-dog{width:78px;bottom:.8rem}h1,h2{letter-spacing:-.026em}}
 @media(prefers-reduced-motion:reduce){.hero-dog,.dog-bob,.dog-leg,.dog-tail,.dog-ear,.dog-tongue{animation:none!important}}
+
+@media(max-width:768px){.hero-dog{animation-duration:18s!important}.dog-bob,.dog-leg,.dog-ear{animation-duration:.38s!important}.dog-tail{animation-duration:.32s!important}.dog-tongue{animation-duration:.34s!important}}
