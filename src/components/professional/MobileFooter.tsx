@@ -10,6 +10,8 @@ const navLinks = [
   { href: "/blog", label: "Blog", icon: PenLine },
   { href: "/#about", label: "About", icon: User },
   { href: "/#contact", label: "Contact", icon: Mail },
+  { href: "/privacy", label: "Privacy", icon: User },
+  { href: "/terms", label: "Terms", icon: PenLine },
   { href: "/portfolio", label: "Portfolio", icon: LayoutGrid },
 ];
 
@@ -33,11 +35,6 @@ const socials = [
     label: "X",
     href: "https://x.com/imalaminrafi",
     icon: <svg viewBox="0 0 24 24" fill="currentColor" className="h-6 w-6"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z" /></svg>,
-  },
-  {
-    label: "Fiverr",
-    href: "https://www.fiverr.com/alaminseller",
-    icon: <svg viewBox="0 0 24 24" fill="currentColor" className="h-6 w-6"><path d="M9.177 5.737a.905.905 0 0 0 .905-.904V3.374H7.954v1.459c0 .498.407.904.905.904h.318zM10.877 8.55h3.02v3.02h-3.02V8.55zM10.877 15.572v3.02h3.02v-3.02h-3.02zM15.097 4.65v1.09a.906.906 0 0 1-.905.905h-.434v3.905h3.02V4.65h3.06a.936.936 0 0 0 .935-.936V2.47h-6.27c-.497 0-.905.408-.905.905v.613h.09a.906.906 0 0 1 .906.662h.503zM15.097 15.572h2.932a.905.905 0 0 0 0-1.81h-2.932v3.02h2.115a.936.936 0 0 1 .936.935v1.155a.936.936 0 0 1-.936.935h-6.57a.905.905 0 0 1-.905-.905V12.13h-3.02v6.77c0 .498.408.905.905.905h6.27v.001h-1.5a.936.936 0 0 0 .936.935h1.5V21h-1.135v1.532h2.87V21h-1.135v-1.14h1.135a.936.936 0 0 0 .936-.935v-.292h2.109a.905.905 0 0 0 0-1.81h-2.109V15.57h-2.115v.002h-1.233v-2.004h3.348a.905.905 0 0 0 0-1.81H15.097v-2.813h-2.553V8.551h-1.667v7.021z" /></svg>,
   },
   {
     label: "WhatsApp",

@@ -148,12 +148,6 @@ export default function ModernHeader() {
                             </div>
                         ) : (
                             <div className="flex items-center gap-2 mr-3">
-                                <Link
-                                    to="/login"
-                                    className="px-4 py-2 text-sm font-semibold text-zinc-600 dark:text-zinc-300 hover:text-zinc-900 dark:hover:text-white transition-colors"
-                                >
-                                    Login
-                                </Link>
                                 <a
                                     href="#contact"
                                     onClick={(e) => scrollToSection(e, "#contact")}
@@ -256,13 +250,6 @@ export default function ModernHeader() {
                         >
                             Book a Call
                         </a>
-                        <Link
-                            to="/login"
-                            onClick={() => setIsMenuOpen(false)}
-                            className="mt-3 block w-full text-center text-sm font-medium text-zinc-400 hover:text-white transition-colors py-2"
-                        >
-                            Login
-                        </Link>
                     </div>
                 </div>
             )}
