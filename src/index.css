@@ -657,3 +657,7 @@ body { background-color: #FFF8EC; }
 .hero-glow-orb { background: radial-gradient(circle, rgb(127 191 154 / 0.35) 0%, transparent 70%); }
 .hero-section-fade { background: linear-gradient(to bottom, transparent, #FFF8EC); }
 .hero-photo-fade { background: linear-gradient(to top, #FFF8EC 0%, transparent 100%); }
+
+html:not(.dark) .bg-white { background-color: #FFF8EC; }
+html:not(.dark) .bg-zinc-50 { background-color: #F3EAD8; }
+html:not(.dark) .bg-zinc-100 { background-color: #EAF3E6; }
