@@ -12,6 +12,7 @@ import ConsentBanner from "./components/analytics/ConsentBanner";
 import FloatingWhatsApp from "./components/FloatingWhatsApp";
 import PageBoundary from "./components/PageBoundary";
 
+
 const LoginPage = lazy(() => import("./pages/Login"));
 const SignupPage = lazy(() => import("./pages/Signup"));
 const DashboardPage = lazy(() => import("./pages/Dashboard"));
@@ -70,7 +71,7 @@ const App = () => (
           <Sonner />
           <BrowserRouter>
             <AdminAuthProvider>
-              <AnalyticsTracker />
+              <RouteSEO /> <AnalyticsTracker />
               <ConsentBanner />
               <FloatingWhatsApp />
               <Suspense fallback={<RouteLoading />}>
