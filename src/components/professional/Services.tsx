@@ -1,35 +1,35 @@
-import { Brain, Globe, TrendingUp, Rocket, Palette, ArrowRight } from "lucide-react";
+import { Brain, Globe, TrendingUp, Rocket, Video, ArrowRight } from "lucide-react";
 
 const services = [
     {
         icon: <Brain className="h-7 w-7" />,
-        title: "AI Business Strategy",
-        description: "Practical AI plans to automate busywork, save time, and grow revenue.",
+        title: "AI Automation",
+        description: "Automate enquiries, follow-ups and admin so your small team saves hours every week.",
         link: "Learn More",
     },
     {
         icon: <Globe className="h-7 w-7" />,
-        title: "Professional Website",
-        description: "Fast, modern, mobile-first websites built to win customers.",
+        title: "Websites",
+        description: "Fast, modern, mobile-first websites that turn European visitors into enquiries and sales.",
         link: "Learn More",
     },
     {
         icon: <TrendingUp className="h-7 w-7" />,
-        title: "Digital Growth Consulting",
-        description: "Clear advice on SEO, content, and marketing that actually converts.",
+        title: "Digital Marketing",
+        description: "SEO, content and campaigns that help local and European customers find and choose you.",
         link: "Learn More",
     },
     {
         icon: <Rocket className="h-7 w-7" />,
         title: "Online Business Setup",
-        description: "From idea to online store — launched ready to sell globally.",
+        description: "From idea to online store — launched ready to sell across Europe.",
         link: "Learn More",
     },
     {
-        icon: <Palette className="h-7 w-7" />,
-        title: "Graphic Design",
-        description: "Professional flyers, banners, social media graphics, brand materials, and visual content — designed to impress your audience and represent your business with style.",
-        link: "Get a Design",
+        icon: <Video className="h-7 w-7" />,
+        title: "Video & Content",
+        description: "Short-form video, social content and brand visuals that explain your offer and build trust.",
+        link: "Discuss Video",
     },
 ];
 
@@ -40,7 +40,7 @@ export default function ServicesSection() {
                 <div className="mb-8 sm:mb-12">
                     <p className="text-xs font-semibold uppercase tracking-widest text-violet-600 dark:text-violet-400 mb-2">Services</p>
                     <h2 className="text-xl sm:text-2xl font-medium text-zinc-900 dark:text-white leading-snug">
-                        Services to grow <span className="text-zinc-400">your business</span>
+                        Services for European <span className="text-zinc-400">small businesses</span>
                     </h2>
                 </div>
 
