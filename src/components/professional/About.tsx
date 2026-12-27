@@ -1,10 +1,10 @@
 import { CheckCircle2 } from "lucide-react";
 
 const highlights = [
-    "AI-first strategy that saves you time and money",
-    "High-performance websites built to convert visitors into customers",
-    "SEO & digital marketing that attracts the right audience",
-    "Clear communication and on-time delivery, worldwide",
+    "AI automation for everyday small-business tasks",
+    "Modern websites that explain your offer clearly",
+    "Digital marketing and video content for your audience",
+    "Clear communication, transparent pricing and ongoing support",
 ];
 
 export default function ProfessionalAbout() {
@@ -17,17 +17,17 @@ export default function ProfessionalAbout() {
                 {/* ─── Mobile layout: photo, name, short bio, CTA ─── */}
                 <div className="sm:hidden flex flex-col items-center text-center">
                     <img
-                        src="/Profile.webp"
-                        alt="Alamin Rafi — AI Business Consultant"
+                        src="/5.png"
+                        alt="Alamin Rafi - AI Business Growth Consultant"
                         loading="lazy"
                         decoding="async"
                         className="h-28 w-28 rounded-full object-cover border-4 border-white/[0.08] shadow-xl shadow-black/30"
                     />
                     <h3 className="mt-5 text-xl font-bold text-zinc-900 dark:text-white">
-                        Alamin Rafi — AI Business Consultant
+                        Alamin Rafi - AI Business Growth Consultant
                     </h3>
                     <p className="mt-3 text-zinc-600 dark:text-zinc-300 text-[15px] leading-[1.6] max-w-xs">
-                        I help small business owners and entrepreneurs grow faster using AI tools, smart strategy, and professional websites. No jargon. Just real results.
+                        I help small businesses in Europe with AI automation, websites, digital marketing and video — practical tools, clear communication and no inflated promises.
                     </p>
                     <a
                         href="/about-alamin-rafi"
@@ -40,20 +40,20 @@ export default function ProfessionalAbout() {
                 {/* ─── Desktop layout ─── */}
                 <div className="hidden sm:block">
                 <h2 className="text-2xl sm:text-4xl font-semibold text-zinc-900 dark:text-white mb-8 sm:mb-14 max-w-2xl leading-snug">
-                    Helping businesses grow with{" "}
-                    <span className="text-violet-600 dark:text-violet-400">AI and websites</span>{" "}
+                    Helping small businesses in Europe grow with{" "}
+                    <span className="text-violet-600 dark:text-violet-400">AI automation, websites and digital marketing</span>{" "}
                     that work.
                 </h2>
 
-                <div className="grid lg:grid-cols-2 gap-8 sm:gap-16 items-start">
+                <div className="mb-12 flex justify-center"><img src="/5.png" alt="Alamin Rafi - AI Business Growth Consultant" loading="lazy" decoding="async" className="h-72 w-72 lg:h-80 lg:w-80 rounded-[2rem] object-cover shadow-2xl shadow-black/20" /></div><div className="grid lg:grid-cols-2 gap-8 sm:gap-16 items-start">
                     {/* Bio */}
                     <div className="space-y-4 text-zinc-600 dark:text-zinc-300 leading-relaxed text-[16px] sm:text-[17px]">
                         {/* Desktop: fuller paragraphs */}
                         <p className="hidden sm:block">
-                            I'm <span className="font-semibold text-zinc-900 dark:text-white">Alamin Rafi</span>, and I help small businesses grow smarter online — combining AI strategy, high-performance web design, and digital marketing that actually converts visitors into customers.
+                            I'm <span className="font-semibold text-zinc-900 dark:text-white">Alamin Rafi</span>, an AI Business Growth Consultant. I help small businesses in Europe use AI automation, modern websites, digital marketing and video in practical ways — to save time, respond to customers faster and present their offer clearly online.
                         </p>
                         <p className="hidden sm:block">
-                            From your first landing page to a complete growth system, I handle strategy, design, and build under one roof — focused on what matters: results, clarity, and value for your business.
+                            My approach is straightforward: understand how your business works, choose tools that genuinely fit, and build simple systems you can actually use. No inflated promises — just clear communication, transparent pricing and support after launch.
                         </p>
                     </div>
 
