@@ -57,14 +57,14 @@ const page = (element: React.ReactNode) => <PageBoundary>{element}</PageBoundary
 /** Shown briefly while a lazily-loaded route's chunk downloads. */
 function RouteLoading() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-white dark:bg-[#0F172A]" aria-hidden="true">
+    <div className="flex min-h-screen items-center justify-center bg-[#FFF8EC] dark:bg-[#0C1F18]" aria-hidden="true">
       <div className="h-8 w-8 animate-spin rounded-full border-2 border-zinc-200 border-t-violet-600" />
     </div>
   );
 }
 
 const App = () => (
-  <ThemeProvider defaultTheme="dark" storageKey="portfolio-theme">
+  <ThemeProvider defaultTheme="light" storageKey="portfolio-theme-light">
       <AuthProvider>
         <TooltipProvider>
           <Toaster />
