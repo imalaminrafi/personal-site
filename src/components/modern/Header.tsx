@@ -88,20 +88,20 @@ export default function ModernHeader() {
         <>
             <header
                 className={cn(
-                    "fixed top-0 left-0 right-0 z-50 transition-all duration-300",
+                    "fixed top-3 sm:top-4 left-3 right-3 sm:left-6 sm:right-6 z-50 transition-all duration-300",
                     isScrolled
-                        ? "py-2 sm:py-3 bg-white/95 dark:bg-[#0F172A]/95 border-b border-zinc-200 dark:border-white/[0.06] shadow-sm backdrop-blur-sm"
-                        : "py-2 sm:py-3 bg-transparent"
+                        ? "py-0"
+                        : "py-0"
                 )}
             >
-                <div className="max-w-7xl mx-auto px-4 sm:px-6 flex items-center justify-between h-10 sm:h-12">
+                <div className="max-w-6xl mx-auto px-4 sm:px-6 flex items-center justify-between h-12 sm:h-14 rounded-full border border-[#E3D9C2] bg-[#FFFCF5]/90 dark:border-white/10 dark:bg-[#132E22]/90 shadow-lg shadow-[#17352A]/10 backdrop-blur-md">
                     {/* Logo */}
                     <Link
                         to="/"
                         onClick={() => setIsMenuOpen(false)}
                         className="flex items-center gap-2.5 text-lg font-black tracking-tighter text-zinc-900 dark:text-white"
                     >
-                        <div className="bg-brand-gradient h-8 w-8 rounded-lg flex items-center justify-center text-[#0F172A] font-black text-sm shadow-md">
+                        <div className="bg-brand-gradient h-8 w-8 rounded-lg flex items-center justify-center text-white font-black text-sm shadow-md">
                             AR
                         </div>
                         <span className="hidden sm:block bg-gradient-to-r from-violet-600 to-cyan-500 dark:from-violet-400 dark:to-cyan-400 bg-clip-text text-transparent">Alamin Rafi</span>
@@ -184,7 +184,7 @@ export default function ModernHeader() {
             {isMenuOpen && (
                 <div
                     id="mobile-navigation"
-                    className="lg:hidden fixed inset-0 z-[80] bg-[#0F172A] flex flex-col"
+                    className="lg:hidden fixed inset-0 z-[80] bg-[#17352A] flex flex-col"
                     role="dialog"
                     aria-modal="true"
                     aria-label="Menu"
@@ -192,7 +192,7 @@ export default function ModernHeader() {
                     {/* Top bar with close */}
                     <div className="flex items-center justify-between h-14 px-4 sm:px-6 border-b border-white/[0.08]">
                         <div className="flex items-center gap-2.5">
-                            <div className="bg-brand-gradient h-8 w-8 rounded-lg flex items-center justify-center text-[#0F172A] font-black text-sm">
+                            <div className="bg-brand-gradient h-8 w-8 rounded-lg flex items-center justify-center text-white font-black text-sm">
                                 AR
                             </div>
                             <span className="text-white font-black tracking-tighter">Alamin Rafi</span>
@@ -215,7 +215,7 @@ export default function ModernHeader() {
                                 className={cn(
                                     "w-full text-left py-4 px-2 rounded-xl text-xl font-semibold text-white hover:bg-white/[0.06] transition-colors border-b border-white/[0.06]",
                                     activeSection === link.href.split("#")[1] && link.href.includes("#")
-                                        ? "text-[#E0C77E]"
+                                        ? "text-[#8FC7A6]"
                                         : ""
                                 )}
                             >
@@ -225,7 +225,7 @@ export default function ModernHeader() {
                     </nav>
 
                     {/* Book a Call — always visible */}
-                    <div className="px-5 pb-10 pt-4 border-t border-white/[0.08] bg-[#0F172A]">
+                    <div className="px-5 pb-10 pt-4 border-t border-white/[0.08] bg-[#17352A]">
                         {user && (
                             <div className="mb-3 flex items-center gap-2">
                                 <Link
