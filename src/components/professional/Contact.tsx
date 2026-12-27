@@ -1,9 +1,8 @@
 import { useState } from "react";
-import { Mail, MessageCircle, Globe, MapPin, Send, CheckCircle2, Briefcase } from "lucide-react";
+import { Mail, MessageCircle, Globe, MapPin, Send, CheckCircle2 } from "lucide-react";
 import { trackContactForm, trackFormSubmit } from "@/utils/analytics";
 
 const WHATSAPP_URL = `https://wa.me/8801917443161?text=${encodeURIComponent("Hi Alamin! I'd like to discuss a project with you.")}`;
-const FIVERR_URL = "https://www.fiverr.com/alaminseller";
 
 const whatsappIcon = (
     <svg viewBox="0 0 24 24" fill="currentColor" className="h-5 w-5">
@@ -79,14 +78,6 @@ export default function ProfessionalContact() {
                         {whatsappIcon} Chat on WhatsApp
                     </a>
                     <a
-                        href={FIVERR_URL}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="flex items-center justify-center gap-2 w-full border border-[#C9A84C] text-[#C9A84C] font-bold py-4 rounded-xl hover:bg-[#C9A84C]/10 active:scale-[0.99] transition-all"
-                    >
-                        <Briefcase className="h-5 w-5" /> View My Fiverr Profile
-                    </a>
-                    <a
                         href="#contact-form"
                         onClick={scrollToForm}
                         className="flex items-center justify-center gap-2 w-full border border-zinc-300 dark:border-white/20 text-zinc-700 dark:text-zinc-200 font-bold py-4 rounded-xl hover:bg-zinc-100 dark:hover:bg-white/[0.06] active:scale-[0.99] transition-all"
@@ -131,23 +122,6 @@ export default function ProfessionalContact() {
                                 <p className="text-xs text-zinc-400 font-medium uppercase tracking-wider mb-1">WhatsApp</p>
                                 <p className="text-zinc-900 dark:text-white font-medium">+880 1917 443161</p>
                                 <p className="text-xs text-zinc-400 mt-0.5">Chat with me directly</p>
-                            </div>
-                        </a>
-
-                        {/* Fiverr */}
-                        <a
-                            href={FIVERR_URL}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="flex items-start gap-4 bg-white dark:bg-[#162032] p-5 rounded-2xl border border-zinc-100 dark:border-zinc-800 hover:shadow-md hover:border-[#C9A84C]/50 dark:hover:border-[#C9A84C]/40 transition-all duration-300 group"
-                        >
-                            <div className="h-11 w-11 rounded-xl bg-[#C9A84C]/12 dark:bg-[#C9A84C]/15 flex items-center justify-center text-[#C9A84C] dark:text-[#E0C77E] shrink-0 group-hover:bg-[#C9A84C] group-hover:text-[#0F172A] transition-all duration-300">
-                                <Briefcase className="h-5 w-5" />
-                            </div>
-                            <div>
-                                <p className="text-xs text-zinc-400 font-medium uppercase tracking-wider mb-1">Fiverr</p>
-                                <p className="text-zinc-900 dark:text-white font-medium">fiverr.com/alaminseller</p>
-                                <p className="text-xs text-zinc-400 mt-0.5">Browse my services on Fiverr</p>
                             </div>
                         </a>
 
@@ -256,10 +230,6 @@ export default function ProfessionalContact() {
                                     Prefer a quick chat? Reach me on{" "}
                                     <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="text-emerald-500 hover:underline font-medium">
                                         WhatsApp
-                                    </a>{" "}
-                                    or{" "}
-                                    <a href={FIVERR_URL} target="_blank" rel="noopener noreferrer" className="text-[#C9A84C] hover:underline font-medium">
-                                        Fiverr
                                     </a>
                                 </p>
                             </form>
