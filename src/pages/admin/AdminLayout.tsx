@@ -5,7 +5,7 @@ import { ErrorBoundary } from "@/components/ErrorBoundary";
 import {
   LayoutDashboard, Briefcase, FolderKanban, FileText, Images, Book, BookOpen,
   MessageCircle, Star, Search, Settings, LogOut, Menu, Globe, Sparkles,
-  Palette, ChevronLeft, PanelLeftRight, ExternalLink,
+  Palette, ChevronLeft, PanelLeft, ExternalLink,
   SearchCheck, BarChart3,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
@@ -240,7 +240,7 @@ export default function AdminLayout({ children, title }: AdminLayoutProps) {
           className="flex h-9 shrink-0 items-center justify-center border-t border-zinc-100 text-zinc-400 transition-colors hover:text-zinc-700 dark:border-white/[0.05] dark:hover:text-zinc-200"
           aria-label={sidebarOpen ? "Collapse sidebar" : "Expand sidebar"}
         >
-          {sidebarOpen ? <ChevronLeft className="h-4 w-4" /> : <PanelLeftRight className="h-4 w-4" />}
+          {sidebarOpen ? <ChevronLeft className="h-4 w-4" /> : <PanelLeft className="h-4 w-4" />}
         </button>
       </aside>
 
