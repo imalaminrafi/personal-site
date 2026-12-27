@@ -10,22 +10,22 @@ const pages: Record<string, { title: string; description: string }> = {
   "/contact": { title: "Contact Alamin Rafi | Start Your Website Project", description: "Contact Alamin Rafi about a new website or redesign. Email imalaminrafi@gmail.com and tell me about your project." },
   "/about-me": { title: "About Me | Alamin Rafi, Web Designer & Developer", description: "Meet Alamin Rafi, a web designer and developer helping small businesses grow with clear, fast, trustworthy websites." },
   "/about-alamin-rafi": { title: "Who Is Alamin Rafi? | Web Designer & Developer", description: "Learn who Alamin Rafi is, what he builds, and how he helps small businesses turn website visitors into customers." },
-  "/services": { title: "Web Design Services | Alamin Rafi", description: "Website design, development and redesign services for small businesses by Alamin Rafi." },
+  "/books": { title: "Books | Alamin Rafi", description: "Books and reading recommendations from Alamin Rafi." },
   "/pricing": { title: "Website Pricing | Alamin Rafi", description: "Clear website design and development pricing from Alamin Rafi for small businesses." },
   "/faq": { title: "Frequently Asked Questions | Alamin Rafi", description: "Answers to common questions about working with Alamin Rafi on a website project." },
   "/privacy": { title: "Privacy Policy | Alamin Rafi", description: "How alaminrafi.com handles personal information." },
   "/terms": { title: "Terms of Service | Alamin Rafi", description: "Terms for using alaminrafi.com and working with Alamin Rafi." },
   "/sitemap": { title: "Sitemap | Alamin Rafi", description: "All pages, portfolio projects and blog posts on alaminrafi.com." },
   "/professional": { title: "Alamin Rafi — Professional Profile", description: "Professional profile, selected work and contact details for Alamin Rafi." },
-  "/modern": { title: "Alamin Rafi | Modern Web Design", description: "Modern, fast websites for small businesses by Alamin Rafi." },
+  "/testimonials": { title: "Testimonials | Alamin Rafi", description: "What clients say about working with Alamin Rafi." }, "/gallery": { title: "Gallery | Alamin Rafi", description: "Photos and work gallery from Alamin Rafi." },
 };
 const projects: Record<string, string> = {
-  "ecomora-fashion": "Ecomora Fashion Store",
-  "luxury-real-estate": "Luxury Real Estate Website",
-  "dental-clinic": "Dental Clinic Website",
-  "restaurant": "Restaurant Website",
-  "fitness-coach": "Fitness Coach Website",
-  "local-service": "Local Service Website",
+  "e-commerce-platform": "E-Commerce Platform",
+  "business-dashboard": "Business Dashboard",
+  "zenhealth-medical-website": "ZenHealth Medical Website",
+  "portfolio-landing-page": "Portfolio Landing Page",
+  "saas-application": "SaaS Application",
+  "real-estate-portal": "Real Estate Portal",
 };
 
 function setMeta(selector: string, attr: string, key: string, value: string) {
