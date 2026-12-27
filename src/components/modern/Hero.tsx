@@ -15,8 +15,8 @@ function SocialLink({ href, label, icon }: SocialLinkProps) {
       rel="noopener noreferrer"
       aria-label={label}
       title={label}
-      className="w-10 h-10 rounded-xl bg-white/[0.06] backdrop-blur-md border border-white/10
-        flex items-center justify-center text-white hover:text-[#C9A84C] hover:border-[#C9A84C]/40
+      className="w-10 h-10 rounded-full bg-white/70 dark:bg-white/[0.06] backdrop-blur-md border border-[#E3D9C2] dark:border-white/10
+        flex items-center justify-center text-[#17352A] dark:text-white hover:text-[#177245] hover:border-[#177245]/40
         transition-colors"
     >
       {icon}
@@ -43,7 +43,7 @@ const particles = [
 /* ─── Main Hero ─────────────────────────────────────────────────────── */
 export default function ModernHeroVisual() {
   return (
-    <section className="relative w-full min-h-screen flex items-center justify-center overflow-hidden pt-20 bg-[#0F172A]">
+    <section className="relative w-full min-h-screen flex items-center justify-center overflow-hidden pt-20 bg-[#FFF8EC] dark:bg-[#0C1F18]">
 
       {/* ─── Subdued background image (kept as subtle texture) ─── */}
       <div className="absolute inset-0 z-0 opacity-[0.14]">
@@ -63,11 +63,11 @@ export default function ModernHeroVisual() {
       </div>
 
       {/* Navy overlay + subtle grid */}
-      <div className="absolute inset-0 z-0 bg-[#0F172A]/70" />
+      <div className="absolute inset-0 z-0 bg-[#FFF8EC] dark:bg-[#0C1F18]/70" />
       <div className="absolute inset-0 z-0 hero-grid-texture opacity-50" />
 
       {/* Static subtle gradient (mobile) — replaces animated effects */}
-      <div className="absolute inset-0 z-0 sm:hidden bg-gradient-to-b from-[#1E293B]/90 via-[#0F172A] to-[#0F172A]" />
+      <div className="absolute inset-0 z-0 sm:hidden bg-gradient-to-b from-[#FFF8EC]/95 via-[#FFF8EC]/85 to-[#FFF8EC] dark:from-[#0C1F18]/95 dark:via-[#0C1F18]/90 dark:to-[#0C1F18]" />
 
       {/* Soft gold glow orbs */}
       <div className="hero-glow-orb w-[28rem] h-[28rem] -top-32 left-1/2 -translate-x-1/2" />
@@ -99,19 +99,19 @@ export default function ModernHeroVisual() {
 
         <h1 className="text-[32px] leading-[1.15] sm:text-6xl lg:text-7xl sm:leading-[1.08] font-black text-white tracking-tight mb-5 sm:mb-6 drop-shadow-xl">
           AI automation, websites and video for{" "}
-          <span className="bg-gradient-to-r from-[#C9A84C] to-[#E6C97A] bg-clip-text text-transparent">
+          <span className="bg-gradient-to-r from-[#177245] to-[#4FA876] bg-clip-text text-transparent">
             European small businesses
           </span>{" "}
           <span className="hidden sm:inline"></span>
         </h1>
 
         {/* Mobile subheadline (max 3 lines) */}
-        <p className="sm:hidden text-zinc-200 text-base leading-[1.6] max-w-xs mx-auto mb-8 font-medium">
+        <p className="sm:hidden text-[#42564A] dark:text-zinc-200 text-base leading-[1.6] max-w-xs mx-auto mb-8 font-medium">
           AI automation, websites, digital marketing and video — practical growth support for European small businesses.
         </p>
 
         {/* Desktop subheadline */}
-        <p className="hidden sm:block text-zinc-200 text-lg sm:text-xl leading-relaxed max-w-2xl mx-auto mb-12 drop-shadow-sm font-medium">
+        <p className="hidden sm:block text-[#42564A] dark:text-zinc-200 text-lg sm:text-xl leading-relaxed max-w-2xl mx-auto mb-12 drop-shadow-sm font-medium">
           I help European small businesses save time and win customers with AI automation, fast websites, digital marketing and video content — without agency overhead.
         </p>
 
