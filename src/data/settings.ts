@@ -41,8 +41,8 @@ const defaultSettings: SiteSettings = {
 };
 
 const defaultSEO: SEOSettings = {
-  metaTitle: "Alamin Rafi — AI Business Growth & Web Development",
-  metaDescription: "I help small businesses and entrepreneurs grow smarter with AI strategy, professional websites, and digital growth consulting. Work with Alamin Rafi.",
+  metaTitle: "Alamin Rafi | AI Automation, Websites & Digital Marketing for Small Businesses",
+  metaDescription: "Alamin Rafi, AI Business Growth Consultant, helps small businesses in Europe with AI automation, websites, digital marketing and video.",
   ogImage: "https://alaminrafi.com/5.png",
   keywords: "ai business consulting, small business growth with ai, web development for small business, digital business strategy, ai consultant, business growth",
   robots: "index, follow",
