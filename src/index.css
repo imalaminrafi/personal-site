@@ -646,3 +646,14 @@ body { background-color: #FFF8EC; }
 .bg-violet-600, .bg-violet-700 { color: #FFFFFF; }
 
 [data-slot="card"] { border-radius: 1.5rem; }
+
+:root { --color-accent: #DDF0E2; --color-accent-hover: #145C39; --color-primary-bg: #FFF8EC; --color-secondary-bg: #F3EAD8; --color-card-bg: #FFFCF5; --color-text-primary: #17352A; --color-text-secondary: #5B6B60; --color-border: #E3D9C2; }
+.bg-brand-gradient { background: linear-gradient(135deg, #177245, #7FBF9A); }
+.gold-eyebrow { border-color: rgb(23 114 69 / 0.3); background-color: rgb(23 114 69 / 0.08); color: #145C39; }
+.premium-card { border-radius: 1.5rem; background-color: #FFFCF5; }
+.dark .premium-card { background-color: #132E22; }
+:focus-visible { outline-color: #177245; }
+.hero-particle { background: rgb(23 114 69 / 0.8); box-shadow: 0 0 8px 1px rgb(23 114 69 / 0.55); }
+.hero-glow-orb { background: radial-gradient(circle, rgb(127 191 154 / 0.35) 0%, transparent 70%); }
+.hero-section-fade { background: linear-gradient(to bottom, transparent, #FFF8EC); }
+.hero-photo-fade { background: linear-gradient(to top, #FFF8EC 0%, transparent 100%); }
