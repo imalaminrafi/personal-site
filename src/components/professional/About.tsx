@@ -17,11 +17,11 @@ export default function ProfessionalAbout() {
                 {/* ─── Mobile layout: photo, name, short bio, CTA ─── */}
                 <div className="sm:hidden flex flex-col items-center text-center">
                     <img
-                        src="/5.png"
+                        src="/about-green.jpg"
                         alt="Alamin Rafi - AI Business Growth Consultant"
                         loading="lazy"
                         decoding="async"
-                        className="h-28 w-28 rounded-full object-cover border-4 border-white/[0.08] shadow-xl shadow-black/30"
+                        className="h-28 w-28 rounded-full object-cover object-[62%_55%] border-4 border-white/[0.08] shadow-xl shadow-black/30"
                     />
                     <h3 className="mt-5 text-xl font-bold text-zinc-900 dark:text-white">
                         Alamin Rafi - AI Business Growth Consultant
@@ -45,7 +45,7 @@ export default function ProfessionalAbout() {
                     that work.
                 </h2>
 
-                <div className="mb-12 flex justify-center"><img src="/5.png" alt="Alamin Rafi - AI Business Growth Consultant" loading="lazy" decoding="async" className="h-72 w-72 lg:h-80 lg:w-80 rounded-[2rem] object-cover shadow-2xl shadow-black/20" /></div><div className="grid lg:grid-cols-2 gap-8 sm:gap-16 items-start">
+                <div className="mb-12 flex justify-center"><img src="/about-green.jpg" alt="Alamin Rafi - AI Business Growth Consultant" loading="lazy" decoding="async" className="h-72 w-72 lg:h-80 lg:w-80 rounded-[2rem] object-cover shadow-2xl shadow-black/20" /></div><div className="grid lg:grid-cols-2 gap-8 sm:gap-16 items-start">
                     {/* Bio */}
                     <div className="space-y-4 text-zinc-600 dark:text-zinc-300 leading-relaxed text-[16px] sm:text-[17px]">
                         {/* Desktop: fuller paragraphs */}
