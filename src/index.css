@@ -9,61 +9,61 @@
 /* ─── Base theme variables ──────────────────────────────────────────── */
 :root {
   color-scheme: light;
-  --background: hsl(0 0% 100%);
-  --foreground: hsl(215 47% 10%);
+  --background: #F7F9FC;
+  --foreground: #071A33;
   --card: hsl(0 0% 100%);
   --card-foreground: hsl(215 47% 10%);
   --popover: hsl(0 0% 100%);
   --popover-foreground: hsl(215 47% 10%);
-  --primary: #C9A84C;
-  --primary-foreground: #0F172A;
+  --primary: #0A6CFF;
+  --primary-foreground: #FFFFFF;
   --secondary: hsl(214 32% 93%);
   --secondary-foreground: hsl(215 47% 10%);
   --muted: hsl(210 40% 96%);
   --muted-foreground: hsl(215 16% 45%);
   --accent: #C9A84C;
-  --accent-foreground: #0F172A;
+  --accent-foreground: #071A33;
   --destructive: hsl(0 84% 60%);
   --destructive-foreground: hsl(210 40% 98%);
   --border: hsl(214 32% 91%);
   --input: hsl(214 32% 91%);
-  --ring: #C9A84C;
+  --ring: #0A6CFF;
   --radius: 0.5rem;
   --section-spacing: 5rem;
   --container-max: 1200px;
-  --gradient-primary: linear-gradient(135deg, #C9A84C 0%, #E6C97A 100%);
+  --gradient-primary: linear-gradient(135deg, #071A33 0%, #0A6CFF 60%, #C9A84C 130%);
   --gradient-subtle: linear-gradient(180deg, hsl(210 40% 98%) 0%, hsl(0 0% 100%) 100%);
   --shadow-card: 0 1px 3px 0 hsl(215 47% 10% / 0.08), 0 1px 2px -1px hsl(215 47% 10% / 0.08);
   --shadow-card-hover: 0 12px 24px -8px hsl(215 47% 10% / 0.12), 0 4px 6px -4px hsl(215 47% 10% / 0.08);
   --font-heading: "Plus Jakarta Sans", "system-ui", sans-serif;
-  --color-gold: #C9A84C;
+  --color-gold: #C9A84C;  --color-electric: #0A6CFF;
   --color-gold-light: #E6C97A;
-  --color-navy: #0F172A;
-  --color-navy-card: #162032;
-  --color-navy-footer: #060E1A;
+  --color-navy: #071A33;
+  --color-navy-card: #0B2447;
+  --color-navy-footer: #030D1A;
 }
 
 .dark {
   color-scheme: dark;
-  --background: #0F172A;
+  --background: #051426;
   --foreground: #F8FAFC;
-  --card: #162032;
+  --card: #0A213F;
   --card-foreground: #F8FAFC;
-  --popover: #1E293B;
+  --popover: #0D2A4F;
   --popover-foreground: #F8FAFC;
-  --primary: #C9A84C;
-  --primary-foreground: #0F172A;
+  --primary: #0A6CFF;
+  --primary-foreground: #FFFFFF;
   --secondary: hsl(216 45% 16%);
   --secondary-foreground: #F8FAFC;
   --muted: hsl(217 45% 15%);
   --muted-foreground: #94A3B8;
   --accent: #C9A84C;
-  --accent-foreground: #0F172A;
+  --accent-foreground: #071A33;
   --destructive: hsl(0 63% 31%);
   --destructive-foreground: #F8FAFC;
   --border: #1E3A5F;
   --input: #1E3A5F;
-  --ring: #C9A84C;
+  --ring: #0A6CFF;
   --gradient-subtle: linear-gradient(180deg, hsl(217 45% 12%) 0%, hsl(217 45% 8%) 100%);
   --shadow-card: 0 1px 3px 0 hsl(0 0% 0% / 0.4), 0 1px 2px -1px hsl(0 0% 0% / 0.4);
   --shadow-card-hover: 0 12px 24px -8px hsl(0 0% 0% / 0.6), 0 4px 6px -4px hsl(0 0% 0% / 0.4);
@@ -99,9 +99,9 @@
   --background-image-gradient-radial: radial-gradient(var(--tw-gradient-stops));
 
   /* ─── Premium dark + gold color system ──────────────────────────── */
-  --color-primary-bg: #0F172A;
+  --color-primary-bg: #051426;
   --color-secondary-bg: #1E293B;
-  --color-card-bg: #162032;
+  --color-card-bg: #0A213F;
   --color-text-primary: #F8FAFC;
   --color-text-secondary: #94A3B8;
   --color-accent: #C9A84C;
