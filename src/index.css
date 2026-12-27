@@ -591,3 +591,58 @@ a[href="/blog/small-business-website-cost-in-europe"] img[alt="Alamin Rafi"] { o
 a[href="/blog/ai-automation-for-small-businesses-in-europe"] img[alt="Alamin Rafi"] { object-position: 50% 12%; filter: hue-rotate(-8deg) saturate(1.15) contrast(1.06); }
 a[href="/blog/who-is-alamin-rafi"] img[alt="Alamin Rafi"] { object-position: 50% 28%; filter: grayscale(0.18) contrast(1.08) brightness(1.02); }
 img[alt="Alamin Rafi"][src*="/5.png"], img[alt="Alamin Rafi"][src*="/4.webp"] { object-position: 50% 22%; }
+
+
+/* Light cream / green theme (inspired by alamin.work, distinct palette). Content, pricing and blog unchanged. */
+:root {
+  --background: #FFF8EC;
+  --foreground: #17352A;
+  --card: #FFFCF5;
+  --card-foreground: #17352A;
+  --popover: #FFFCF5;
+  --popover-foreground: #17352A;
+  --primary: #177245;
+  --primary-foreground: #FFFFFF;
+  --secondary: #EAF3E6;
+  --secondary-foreground: #17352A;
+  --muted: #F3EAD8;
+  --muted-foreground: #5B6B60;
+  --accent: #DDF0E2;
+  --accent-foreground: #17352A;
+  --border: #E3D9C2;
+  --input: #E3D9C2;
+  --ring: #177245;
+  --radius: 1.25rem;
+  --gradient-primary: linear-gradient(135deg, #17352A 0%, #177245 60%, #7FBF9A 130%);
+  --gradient-subtle: linear-gradient(180deg, #FFF8EC 0%, #FFFCF5 100%);
+  --shadow-card: 0 1px 3px rgb(23 53 42 / 0.08), 0 1px 2px -1px rgb(23 53 42 / 0.08);
+  --shadow-card-hover: 0 12px 24px -8px rgb(23 53 42 / 0.14), 0 4px 6px -4px rgb(23 53 42 / 0.08);
+  --color-gold: #177245;
+  --color-electric: #177245;
+  --color-gold-light: #7FBF9A;
+  --color-navy: #17352A;
+  --color-navy-card: #EAF3E6;
+  --color-navy-footer: #17352A;
+  --color-violet-50: #EFF8F0; --color-violet-100: #DDF0E2; --color-violet-200: #BFE3CC; --color-violet-300: #8FC7A6; --color-violet-400: #4FA876; --color-violet-500: #2E8B5E; --color-violet-600: #177245; --color-violet-700: #145C39; --color-violet-800: #0F4A2E; --color-violet-900: #0B3823; --color-violet-950: #07271A;
+  --color-cyan-50: #F2F8EC; --color-cyan-100: #E4F0DC; --color-cyan-200: #C8DFC0; --color-cyan-300: #A8CBA0; --color-cyan-400: #7FBF9A; --color-cyan-500: #3E9B6B; --color-cyan-600: #177245; --color-cyan-700: #145C39; --color-cyan-800: #0F4A2E; --color-cyan-900: #0B3823; --color-cyan-950: #07271A;
+  --color-indigo-50: #EFF5EE; --color-indigo-100: #DDE9DD; --color-indigo-200: #B9CDB9; --color-indigo-300: #8FAE94; --color-indigo-400: #6E9778; --color-indigo-500: #4E7D5E; --color-indigo-600: #35634A; --color-indigo-700: #2A523D; --color-indigo-800: #1E4231; --color-indigo-900: #17352A; --color-indigo-950: #0C241B;
+}
+.dark {
+  --background: #0C1F18;
+  --card: #132E22;
+  --popover: #17352A;
+  --primary: #2E8B5E;
+  --accent: #DDF0E2;
+  --accent-foreground: #17352A;
+  --ring: #4FA876;
+  --color-navy-card: #132E22;
+  --color-navy-footer: #07271A;
+}
+body { background-color: #FFF8EC; }
+.dark body { background-color: #0C1F18; }
+.btn-gold { background-color: #177245; color: #FFFFFF; border-radius: 9999px; }
+.btn-gold:hover { background-color: #145C39; }
+.btn-gold-outline { border-color: #177245; color: #177245; border-radius: 9999px; }
+.bg-violet-600, .bg-violet-700 { color: #FFFFFF; }
+
+[data-slot="card"] { border-radius: 1.5rem; }
