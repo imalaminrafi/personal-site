@@ -97,7 +97,7 @@ export default function ModernHeroVisual() {
           For European Small Businesses
         </div>
 
-        <h1 className="text-[32px] leading-[1.15] sm:text-6xl lg:text-7xl sm:leading-[1.08] font-black text-white tracking-tight mb-5 sm:mb-6 drop-shadow-xl">
+        <h1 className="text-[32px] leading-[1.15] sm:text-6xl lg:text-7xl sm:leading-[1.08] font-black text-[#17352A] dark:text-white tracking-tight mb-5 sm:mb-6 drop-shadow-xl">
           AI automation, websites and video for{" "}
           <span className="bg-gradient-to-r from-[#177245] to-[#4FA876] bg-clip-text text-transparent">
             European small businesses
