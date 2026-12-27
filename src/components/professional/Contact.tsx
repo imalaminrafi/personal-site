@@ -27,7 +27,7 @@ export default function ProfessionalContact() {
         const body = encodeURIComponent(
             `Name: ${form.name}\nEmail: ${form.email}\n\nMessage:\n${form.message}`
         );
-        window.open(`mailto:hello@alaminrafi.com?subject=${subject}&body=${body}`);
+        window.open(`mailto:imalaminrafi@gmail.com?subject=${subject}&body=${body}`);
         setSubmitted(true);
         setTimeout(() => setSubmitted(false), 5000);
     };
@@ -91,7 +91,7 @@ export default function ProfessionalContact() {
                     <div className="hidden lg:block lg:col-span-2 space-y-6">
                         {/* Email */}
                         <a
-                            href="mailto:hello@alaminrafi.com"
+                            href="mailto:imalaminrafi@gmail.com"
                             data-ga="email_click"
                             data-ga-location="contact"
                             className="flex items-start gap-4 bg-white dark:bg-[#162032] p-5 rounded-2xl border border-zinc-100 dark:border-zinc-800 hover:shadow-md hover:border-violet-200 dark:hover:border-violet-800 transition-all duration-300 group"
@@ -101,7 +101,7 @@ export default function ProfessionalContact() {
                             </div>
                             <div>
                                 <p className="text-xs text-zinc-400 font-medium uppercase tracking-wider mb-1">Email</p>
-                                <p className="text-zinc-900 dark:text-white font-medium">hello@alaminrafi.com</p>
+                                <p className="text-zinc-900 dark:text-white font-medium">imalaminrafi@gmail.com</p>
                                 <p className="text-xs text-zinc-400 mt-0.5">Send me an email anytime</p>
                             </div>
                         </a>
@@ -127,7 +127,7 @@ export default function ProfessionalContact() {
 
                         {/* Website */}
                         <a
-                            href="https://alaminrafi.com/portfolio"
+                            href="https://alaminrafi.com"
                             target="_blank"
                             rel="noopener noreferrer"
                             data-ga="website_click"
@@ -139,7 +139,7 @@ export default function ProfessionalContact() {
                             </div>
                             <div>
                                 <p className="text-xs text-zinc-400 font-medium uppercase tracking-wider mb-1">Website</p>
-                                <p className="text-zinc-900 dark:text-white font-medium">alaminrafi.com/portfolio</p>
+                                <p className="text-zinc-900 dark:text-white font-medium">alaminrafi.com</p>
                                 <p className="text-xs text-zinc-400 mt-0.5">Browse my recent work</p>
                             </div>
                         </a>
@@ -151,8 +151,8 @@ export default function ProfessionalContact() {
                             </div>
                             <div>
                                 <p className="text-xs text-zinc-400 font-medium uppercase tracking-wider mb-1">Location</p>
-                                <p className="text-zinc-900 dark:text-white font-medium">Remote — Worldwide</p>
-                                <p className="text-xs text-zinc-400 mt-0.5">Serving clients globally</p>
+                                <p className="text-zinc-900 dark:text-white font-medium">Remote — Europe-focused</p>
+                                <p className="text-xs text-zinc-400 mt-0.5">Working with European small businesses</p>
                             </div>
                         </div>
 
