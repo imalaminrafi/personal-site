@@ -661,3 +661,7 @@ body { background-color: #FFF8EC; }
 html:not(.dark) .bg-white { background-color: #FFF8EC; }
 html:not(.dark) .bg-zinc-50 { background-color: #F3EAD8; }
 html:not(.dark) .bg-zinc-100 { background-color: #EAF3E6; }
+
+.bg-\[\#C9A84C\] { background-color: #177245; color: #FFFFFF; }
+.text-\[\#C9A84C\] { color: #177245; }
+.border-\[\#C9A84C\] { border-color: #177245; }
