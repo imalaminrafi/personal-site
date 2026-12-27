@@ -94,25 +94,25 @@ export default function ModernHeroVisual() {
 
         <div className="gold-eyebrow mb-6 sm:mb-8">
           <Sparkles className="w-3.5 h-3.5" />
-          AI &amp; Digital Strategy
+          For European Small Businesses
         </div>
 
         <h1 className="text-[32px] leading-[1.15] sm:text-6xl lg:text-7xl sm:leading-[1.08] font-black text-white tracking-tight mb-5 sm:mb-6 drop-shadow-xl">
-          From Small Business to{" "}
+          AI automation, websites and video for{" "}
           <span className="bg-gradient-to-r from-[#C9A84C] to-[#E6C97A] bg-clip-text text-transparent">
-            Smart Business
+            European small businesses
           </span>{" "}
-          <span className="hidden sm:inline">— with AI</span>
+          <span className="hidden sm:inline"></span>
         </h1>
 
         {/* Mobile subheadline (max 3 lines) */}
         <p className="sm:hidden text-zinc-200 text-base leading-[1.6] max-w-xs mx-auto mb-8 font-medium">
-          AI strategy. Professional websites. Real business growth — for entrepreneurs who want to compete globally.
+          AI automation, websites, digital marketing and video — practical growth support for European small businesses.
         </p>
 
         {/* Desktop subheadline */}
         <p className="hidden sm:block text-zinc-200 text-lg sm:text-xl leading-relaxed max-w-2xl mx-auto mb-12 drop-shadow-sm font-medium">
-          I help small businesses worldwide grow smarter with AI-driven strategy, high-performance websites, and digital marketing that turns visitors into customers.
+          I help European small businesses save time and win customers with AI automation, fast websites, digital marketing and video content — without agency overhead.
         </p>
 
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-5">
@@ -127,16 +127,16 @@ export default function ModernHeroVisual() {
         {/* Mobile trust stats */}
         <div className="sm:hidden mt-10 grid grid-cols-3 max-w-sm mx-auto">
           <div className="text-center">
-            <p className="text-[22px] font-bold text-white leading-none">76+</p>
-            <p className="text-[#94A3B8] text-xs mt-1.5">Clients</p>
+            <p className="text-[22px] font-bold text-white leading-none">AI</p>
+            <p className="text-[#94A3B8] text-xs mt-1.5">Automation</p>
           </div>
           <div className="text-center border-x border-[#3A4658]">
-            <p className="text-[22px] font-bold text-white leading-none">8+</p>
-            <p className="text-[#94A3B8] text-xs mt-1.5">Years</p>
+            <p className="text-[22px] font-bold text-white leading-none">Web</p>
+            <p className="text-[#94A3B8] text-xs mt-1.5">Websites</p>
           </div>
           <div className="text-center">
-            <p className="text-[22px] font-bold text-white leading-none">Global</p>
-            <p className="text-[#94A3B8] text-xs mt-1.5">Work</p>
+            <p className="text-[22px] font-bold text-white leading-none">Video</p>
+            <p className="text-[#94A3B8] text-xs mt-1.5">& Marketing</p>
           </div>
         </div>
 
