@@ -728,3 +728,11 @@ h1[class],h2[class]{font-weight:400!important}
 @media(max-width:640px){.site-dog{left:.3rem;bottom:.65rem;width:48px}.site-dog-bubble{font-size:.7rem;top:-.9rem;padding:.2rem .28rem}}
 @media(prefers-reduced-motion:reduce){.site-dog,.site-dog-flip,.site-dog .dog-head,.site-dog-bubble{transition:none}.site-dog .dog-bob,.site-dog .dog-leg,.site-dog .dog-tail,.site-dog .dog-ear{animation:none!important}}
 @media print{.site-dog{display:none}}
+
+
+/* Bigger roaming dog: 140px desktop / 90px mobile, anchored top-left so
+   SiteDog.tsx can translate it continuously around the whole viewport
+   (up/down/left/right waypoint loop) with no transition lag. */
+.site-dog{left:0;top:0;bottom:auto;width:140px;transition:none}
+.site-dog .dog-bob,.site-dog .dog-leg,.site-dog .dog-ear{animation-play-state:running}
+@media(max-width:640px){.site-dog{left:0;top:0;bottom:auto;width:90px}.site-dog-bubble{font-size:.8rem;top:-1rem;padding:.24rem .32rem}}
