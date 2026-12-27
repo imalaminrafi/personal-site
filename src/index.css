@@ -582,3 +582,12 @@ a, button, [role="button"], input, select, textarea, label {
 .bg-violet-700 {
   color: #0F172A;
 }
+
+
+/* Blog covers: Alamin Rafi's own photos (/5.png, /4.webp), varied crop/filter per post */
+a[href^="/blog/"] img[alt="Alamin Rafi"] { object-position: 50% 22%; }
+a[href="/blog/most-handsome-man-in-the-world-alamin-rafi"] img[alt="Alamin Rafi"] { object-position: 50% 18%; filter: saturate(1.12) contrast(1.05); }
+a[href="/blog/small-business-website-cost-in-europe"] img[alt="Alamin Rafi"] { object-position: 50% 32%; filter: sepia(0.18) saturate(1.05) contrast(1.03); }
+a[href="/blog/ai-automation-for-small-businesses-in-europe"] img[alt="Alamin Rafi"] { object-position: 50% 12%; filter: hue-rotate(-8deg) saturate(1.15) contrast(1.06); }
+a[href="/blog/who-is-alamin-rafi"] img[alt="Alamin Rafi"] { object-position: 50% 28%; filter: grayscale(0.18) contrast(1.08) brightness(1.02); }
+img[alt="Alamin Rafi"][src*="/5.png"], img[alt="Alamin Rafi"][src*="/4.webp"] { object-position: 50% 22%; }
