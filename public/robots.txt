@@ -14,7 +14,7 @@ User-agent: *
 Allow: /
 
 Sitemap: https://alaminrafi.com/sitemap.xml
-Sitemap: https://alaminrafi.com/sitemap-images.xml
+
 
 # Crawl delay
 Crawl-delay: 10
