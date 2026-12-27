@@ -102,30 +102,26 @@ export default function SiteDog() {
 
   return (
     <div ref={dogRef} className="site-dog" aria-hidden="true">
+      <span className="site-dog-bubble">🐾</span>
       <div ref={flipRef} className="site-dog-flip">
-        <span className="site-dog-bubble">🐾</span>
-        <svg viewBox="0 0 120 96" role="presentation" focusable="false">
+        <svg viewBox="0 0 120 72" fill="none" xmlns="http://www.w3.org/2000/svg">
           <g className="dog-bob">
-            <g className="dog-leg dog-leg-b">
-              <path d="M34 66v18" stroke="#b96a32" strokeWidth="8" strokeLinecap="round" />
-              <path d="M34 84h9" stroke="#8a4b22" strokeWidth="6" strokeLinecap="round" />
-            </g>
-            <g className="dog-leg">
-              <path d="M76 66v18" stroke="#b96a32" strokeWidth="8" strokeLinecap="round" />
-              <path d="M76 84h9" stroke="#8a4b22" strokeWidth="6" strokeLinecap="round" />
-            </g>
-            <path className="dog-tail" d="M22 52C10 46 6 34 12 24" fill="none" stroke="#c97b3d" strokeWidth="8" strokeLinecap="round" />
-            <ellipse cx="54" cy="58" rx="34" ry="18" fill="#d98e4a" />
-            <ellipse cx="46" cy="52" rx="15" ry="9" fill="#f2c184" opacity=".75" />
+            <path className="dog-tail" d="M24 34 Q10 30 8 16" stroke="#d99a55" strokeWidth="7" strokeLinecap="round" fill="none" />
+            <g className="dog-leg dog-leg-b"><rect x="30" y="46" width="7" height="20" rx="3.5" fill="#c98a4b" /></g>
+            <g className="dog-leg"><rect x="40" y="46" width="7" height="20" rx="3.5" fill="#d99a55" /></g>
+            <g className="dog-leg dog-leg-b"><rect x="70" y="46" width="7" height="20" rx="3.5" fill="#c98a4b" /></g>
+            <g className="dog-leg"><rect x="80" y="46" width="7" height="20" rx="3.5" fill="#d99a55" /></g>
+            <ellipse cx="56" cy="38" rx="34" ry="17" fill="#e6b06e" />
+            <ellipse cx="44" cy="33" rx="13" ry="9" fill="#c98a4b" opacity="0.65" />
+            <ellipse cx="58" cy="46" rx="24" ry="8" fill="#f4e3c8" opacity="0.8" />
             <g className="dog-head">
-              <circle cx="86" cy="42" r="19" fill="#e09a55" />
-              <path className="dog-ear" d="M76 28c-8 2-11 16-5 25 5 7 14 3 15-6 1-10-3-20-10-19Z" fill="#8a4b22" />
-              <ellipse cx="101" cy="50" rx="13" ry="9" fill="#f2c184" />
-              <circle cx="112" cy="47" r="4" fill="#2b211c" />
-              <circle cx="91" cy="38" r="3.2" fill="#2b211c" />
-              <path d="M96 56c4 3 9 3 13 0" fill="none" stroke="#8a4b22" strokeWidth="2.5" strokeLinecap="round" />
+              <circle cx="92" cy="28" r="15" fill="#e6b06e" />
+              <path className="dog-ear" d="M84 16 Q74 24 80 38 Q88 40 90 28 Z" fill="#a96a35" />
+              <ellipse cx="104" cy="34" rx="10" ry="7" fill="#f4e3c8" />
+              <circle cx="112" cy="31" r="3.4" fill="#33261a" />
+              <circle cx="96" cy="25" r="2.6" fill="#33261a" />
+              <path d="M82 40 Q92 46 101 41" fill="none" stroke="#c9a227" strokeWidth="4" strokeLinecap="round" />
             </g>
-            <path d="M72 55c6 5 13 6 20 2" fill="none" stroke="#2563eb" strokeWidth="5" strokeLinecap="round" />
           </g>
         </svg>
       </div>
