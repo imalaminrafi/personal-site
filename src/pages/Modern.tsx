@@ -10,6 +10,7 @@ import GrowthInsightsSection from "@/components/professional/GrowthInsights";
 import GetStartedButton from "@/components/professional/GetStarted";
 import SectionBoundary from "@/components/SectionBoundary";
 import PWAInstallPrompt from "@/components/PWAInstallPrompt";
+import SiteDog from "@/components/SiteDog";
 
 export default function ModernPage() {
     return (
@@ -27,6 +28,7 @@ export default function ModernPage() {
             <GetStartedButton />
             <SectionBoundary name="Footer"><ProfessionalFooter /></SectionBoundary>
             <SectionBoundary name="PWAInstallPrompt" fallback={null}><PWAInstallPrompt /></SectionBoundary>
+            <SiteDog />
         </div>
     );
 }

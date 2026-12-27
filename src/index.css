@@ -707,3 +707,24 @@ h1,h2{font-weight:400;letter-spacing:-.035em}h1 *,h2 *{font-weight:400!important
 h1,h2{font-weight:400!important;font-family:Poppins,Inter,sans-serif!important}
 
 h1[class],h2[class]{font-weight:400!important}
+
+
+/* Site-wide walking dog (SiteDog.tsx): fixed, transform-only movement.
+   Reuses the hero dog's leg/bob/tail/ear keyframes above; the old
+   hero-only dog is retired so there is only ever one dog on screen. */
+.hero-dog{display:none}
+.site-dog{position:fixed;left:.6rem;bottom:.9rem;width:84px;z-index:40;pointer-events:none;opacity:.96;filter:drop-shadow(0 8px 10px rgb(23 53 42/.16));transition:transform .55s ease-out;will-change:transform}
+.site-dog svg{display:block;width:100%;height:auto;overflow:visible}
+.site-dog-flip{transition:transform .3s ease}
+/* Legs/bob/ears only move while actually walking; tail keeps wagging. */
+.site-dog .dog-bob,.site-dog .dog-leg,.site-dog .dog-ear{animation-play-state:paused}
+.site-dog.is-walking .dog-bob,.site-dog.is-walking .dog-leg,.site-dog.is-walking .dog-ear{animation-play-state:running}
+.site-dog .dog-head{transform-box:fill-box;transform-origin:20% 80%;transition:transform .35s ease}
+.site-dog-bubble{position:absolute;right:-.35rem;top:-1.15rem;font-size:.95rem;line-height:1;background:#fff;border:1px solid rgb(23 53 42/.12);border-radius:999px;padding:.28rem .38rem;box-shadow:0 4px 12px rgb(23 53 42/.14);opacity:0;transform:translateY(4px) scale(.7);transition:opacity .25s ease,transform .25s ease}
+/* Paused/focused near a main heading or primary button: look up, wag fast. */
+.site-dog.is-focused .dog-head{transform:rotate(-8deg) translateY(-2px)}
+.site-dog.is-focused .dog-tail{animation-duration:.16s}
+.site-dog.is-focused .site-dog-bubble{opacity:1;transform:translateY(0) scale(1)}
+@media(max-width:640px){.site-dog{left:.3rem;bottom:.65rem;width:48px}.site-dog-bubble{font-size:.7rem;top:-.9rem;padding:.2rem .28rem}}
+@media(prefers-reduced-motion:reduce){.site-dog,.site-dog-flip,.site-dog .dog-head,.site-dog-bubble{transition:none}.site-dog .dog-bob,.site-dog .dog-leg,.site-dog .dog-tail,.site-dog .dog-ear{animation:none!important}}
+@media print{.site-dog{display:none}}
