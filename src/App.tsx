@@ -10,7 +10,7 @@ import Index from "./pages/Index";
 import AnalyticsTracker from "./components/analytics/AnalyticsTracker";
 import ConsentBanner from "./components/analytics/ConsentBanner";
 import FloatingWhatsApp from "./components/FloatingWhatsApp";
-import PageBoundary from "./components/PageBoundary";
+import PageBoundary from "./components/PageBoundary"; import RouteSEO from "./components/RouteSEO";
 
 
 const LoginPage = lazy(() => import("./pages/Login"));
