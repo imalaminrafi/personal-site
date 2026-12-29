@@ -7,7 +7,7 @@ const QUICK = ["What services do you offer?", "How much is a website?", "Book a 
 
 function fallbackReply(q: string): string {
   const s = q.toLowerCase();
-  if (/price|cost|pricing|quote|€|euro/.test(s)) return "Website packages start at €390+ (Basic), €790+ (Standard) and €1,490+ (Premium), with a custom quote for your exact needs. See /pricing or email imalaminrafi@gmail.com.";
+  if (/how much|price|cost|pricing|quote|€|euro/.test(s)) return "Website packages start at €390+ (Basic), €790+ (Standard) and €1,490+ (Premium), with a custom quote for your exact needs. See /pricing or email imalaminrafi@gmail.com.";
   if (/book|call|meeting|consult/.test(s)) return "You can book a call via the Book a Call button at the top, use WhatsApp (green button), or email imalaminrafi@gmail.com.";
   if (/service|offer|do you do|automation|website|seo|marketing|video/.test(s)) return "Alamin Rafi helps European small businesses with AI automation, fast mobile-first websites, SEO and digital marketing, online business setup, and video content.";
   if (/who|alamin|about/.test(s)) return "Alamin Rafi is an AI Business Growth Consultant helping small businesses in Europe save time and win customers with AI automation, websites and digital marketing. More at /about-alamin-rafi.";
