@@ -106,6 +106,7 @@ const App = () => (
                 <Route path="/rss" element={page(<RssFeed />)} />
                 <Route path="/rss.xml" element={page(<RssFeed />)} />
                 <Route path="/admin/login" element={page(<AdminLogin />)} />
+                <Route path="/admin" element={page(<AdminLogin />)} />
                 <Route path="/admin/dashboard" element={page(<AdminDashboard />)} />
                 <Route path="/admin/blog" element={page(<AdminBlog />)} />
                 <Route path="/admin/pricing" element={page(<AdminPricing />)} />
