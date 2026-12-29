@@ -51,7 +51,7 @@ export default function PortfolioProjectPage() {
     }
   }, [location.hash, slug]);
 
-  const avg = project ? getAverageRating(project) : 0;
+  const avg = project ? getAverageRating(project) : 0; const hasLivePreview = Boolean(project?.liveUrl?.trim());
   const hasCaseStudy = Boolean(
     project?.caseStudy?.challenge || project?.caseStudy?.approach || project?.caseStudy?.results?.length
   );
@@ -124,13 +124,13 @@ export default function PortfolioProjectPage() {
 
             <div className="flex gap-3 shrink-0">
               <a
-                href="#live-preview"
+                href={hasLivePreview ? "#live-preview" : hasCaseStudy ? "#case-study" : "/portfolio"}
                 data-ga="portfolio_button_click"
                 data-ga-location={project.title}
                 onClick={() => trackPortfolioButton(project.title, "live_preview")}
                 className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-violet-600 hover:bg-violet-700 text-white text-sm font-bold transition-all shadow-lg shadow-violet-600/20"
               >
-                <MonitorPlay className="w-4 h-4" /> Live Preview
+                <MonitorPlay className="w-4 h-4" /> {hasLivePreview ? "Live Preview" : hasCaseStudy ? "View Case Study" : "All Works"}
               </a>
               {hasCaseStudy && (
                 <a
@@ -298,7 +298,7 @@ export default function PortfolioProjectPage() {
                 to="/portfolio"
                 className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-white/20 text-[#0F172A] text-sm font-bold hover:bg-white/40 transition-colors"
               >
-                <ArrowLeft className="w-4 h-4" /> All Projects
+                <ArrowLeft className="w-4 h-4" /> All Works
               </Link>
             </div>
           </div>
