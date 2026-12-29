@@ -101,17 +101,18 @@ export default async function handler(req: Request) {
       headers: {
         "Content-Type": "text/event-stream; charset=utf-8",
         "Cache-Control": "no-cache",
-        Connection: "keep-alive",
+        "Connection": "keep-alive",
       },
     });
-  } catch (error) {
-    console.error("Error in chat API:", error);
-    return new Response(
-      JSON.stringify({ error: "Internal server error" }),
-      {
-        status: 500,
-        headers: { "Content-Type": "application/json" },
-      }
-    );
+  } catch (error: unknown) {
+    console.error("Claude API Error:", error);
+    const message = error instanceof Error ? error.message : String(error);
+    return new Response(JSON.stringify({
+      error: "Failed to communicate with Claude.",
+      details: message
+    }), {
+      status: 500,
+      headers: { "Content-Type": "application/json" },
+    });
   }
 }
