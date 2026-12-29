@@ -10,8 +10,9 @@ import Index from "./pages/Index";
 import AnalyticsTracker from "./components/analytics/AnalyticsTracker";
 import ConsentBanner from "./components/analytics/ConsentBanner";
 import FloatingWhatsApp from "./components/FloatingWhatsApp";
-import PageBoundary from "./components/PageBoundary"; import RouteSEO from "./components/RouteSEO";
-
+import AutoChatWidget from "./components/AutoChatWidget";
+import PageBoundary from "./components/PageBoundary";
+import RouteSEO from "./components/RouteSEO";
 
 const LoginPage = lazy(() => import("./pages/Login"));
 const SignupPage = lazy(() => import("./pages/Signup"));
@@ -51,6 +52,7 @@ const GalleryPage = lazy(() => import("./pages/Gallery"));
 const FAQPage = lazy(() => import("./pages/FAQ"));
 const PrivacyPage = lazy(() => import("./pages/Privacy"));
 const TermsPage = lazy(() => import("./pages/Terms"));
+
 /** Wrap each route so a crashing page can't blank the whole app. */
 const page = (element: React.ReactNode) => <PageBoundary>{element}</PageBoundary>;
 
@@ -65,68 +67,68 @@ function RouteLoading() {
 
 const App = () => (
   <ThemeProvider defaultTheme="light" storageKey="portfolio-theme-light">
-      <AuthProvider>
-        <TooltipProvider>
-          <Toaster />
-          <Sonner />
-          <BrowserRouter>
-            <AdminAuthProvider>
-              <RouteSEO /> <AnalyticsTracker />
-              <ConsentBanner />
-              <FloatingWhatsApp />
-              <Suspense fallback={<RouteLoading />}>
-                <Routes>
-                  <Route path="/" element={page(<Index />)} />
-                  <Route path="/login" element={page(<LoginPage />)} />
-                  <Route path="/signup" element={page(<SignupPage />)} />
-                  <Route path="/dashboard" element={page(<DashboardPage />)} />
-                  <Route path="/project/:id" element={page(<ProjectTrackerPage />)} />
-                  <Route path="/portfolio" element={page(<PortfolioPage />)} />
-                  <Route path="/portfolio/:slug" element={page(<PortfolioProjectPage />)} />
-                  <Route path="/blog" element={page(<BlogPage />)} />
-                  <Route path="/blog/:slug" element={page(<BlogPostPage />)} />
-                  <Route path="/books" element={page(<BooksPage />)} />
-                  <Route path="/books/:id" element={page(<BookDetailPage />)} />
-                  <Route path="/contact" element={page(<ContactPage />)} />
-                  <Route path="/pricing" element={page(<PricingPage />)} />
-                  <Route path="/testimonials" element={page(<TestimonialsPage />)} />
-                  <Route path="/gallery" element={page(<GalleryPage />)} />
-                  <Route path="/faq" element={page(<FAQPage />)} />
-                  <Route path="/privacy" element={page(<PrivacyPage />)} />
-                  <Route path="/terms" element={page(<TermsPage />)} />
-                  <Route path="/about-me" element={page(<AboutMe />)} />
-                  <Route path="/about-alamin-rafi" element={page(<AboutAlaminRafi />)} />
-                  <Route path="/professional" element={page(<ProfessionalPage />)} />
-                  <Route path="/sitemap" element={page(<SitemapPage />)} />
-                  <Route path="/sitemap.xml" element={page(<SitemapPage />)} />
-                  <Route path="/sitemap-images.xml" element={page(<SitemapPage />)} />
-                  <Route path="/rss" element={page(<RssFeed />)} />
-                  <Route path="/rss.xml" element={page(<RssFeed />)} />
-                  <Route path="/admin" element={page(<AdminLogin />)} />
-                  <Route path="/admin/login" element={page(<AdminLogin />)} />
-                  <Route path="/admin/dashboard" element={page(<AdminDashboard />)} />
-                  <Route path="/admin/blog" element={page(<AdminBlog />)} />
-                  <Route path="/admin/pricing" element={page(<AdminPricing />)} />
-                  <Route path="/admin/portfolio" element={page(<AdminPortfolio />)} />
-                  <Route path="/admin/projects" element={page(<AdminProjects />)} />
-                  <Route path="/admin/testimonials" element={page(<AdminTestimonials />)} />
-                  <Route path="/admin/gallery" element={page(<AdminGallery />)} />
-                  <Route path="/admin/book" element={page(<AdminBook />)} />
-                  <Route path="/admin/messages" element={page(<AdminMessages />)} />
-                  <Route path="/admin/media" element={page(<AdminMedia />)} />
-                  <Route path="/admin/seo" element={page(<AdminSEO />)} />
-                  <Route path="/admin/settings" element={page(<AdminSettings />)} />
-                  <Route path="/admin/analytics" element={page(<AdminAnalytics />)} />
-                  <Route path="/admin/about" element={page(<AdminAbout />)} />
-                  <Route path="*" element={page(<NotFound />)} />
-                </Routes>
-              </Suspense>
-              </AdminAuthProvider>
-            </BrowserRouter>
-          </TooltipProvider>
-        </AuthProvider>
-      </ThemeProvider>
-  );
-
+    <AuthProvider>
+      <TooltipProvider>
+        <Toaster />
+        <Sonner />
+        <BrowserRouter>
+          <AdminAuthProvider>
+            <RouteSEO /> <AnalyticsTracker />
+            <ConsentBanner />
+            <FloatingWhatsApp />
+            <AutoChatWidget />
+            <Suspense fallback={<RouteLoading />}>
+              <Routes>
+                <Route path="/" element={page(<Index />)} />
+                <Route path="/login" element={page(<LoginPage />)} />
+                <Route path="/signup" element={page(<SignupPage />)} />
+                <Route path="/dashboard" element={page(<DashboardPage />)} />
+                <Route path="/project/:id" element={page(<ProjectTrackerPage />)} />
+                <Route path="/portfolio" element={page(<PortfolioPage />)} />
+                <Route path="/portfolio/:slug" element={page(<PortfolioProjectPage />)} />
+                <Route path="/blog" element={page(<BlogPage />)} />
+                <Route path="/blog/:slug" element={page(<BlogPostPage />)} />
+                <Route path="/books" element={page(<BooksPage />)} />
+                <Route path="/books/:id" element={page(<BookDetailPage />)} />
+                <Route path="/contact" element={page(<ContactPage />)} />
+                <Route path="/pricing" element={page(<PricingPage />)} />
+                <Route path="/testimonials" element={page(<TestimonialsPage />)} />
+                <Route path="/gallery" element={page(<GalleryPage />)} />
+                <Route path="/faq" element={page(<FAQPage />)} />
+                <Route path="/privacy" element={page(<PrivacyPage />)} />
+                <Route path="/terms" element={page(<TermsPage />)} />
+                <Route path="/about-me" element={page(<AboutMe />)} />
+                <Route path="/about-alamin-rafi" element={page(<AboutAlaminRafi />)} />
+                <Route path="/professional" element={page(<ProfessionalPage />)} />
+                <Route path="/sitemap" element={page(<SitemapPage />)} />
+                <Route path="/sitemap.xml" element={page(<SitemapPage />)} />
+                <Route path="/sitemap-images.xml" element={page(<SitemapPage />)} />
+                <Route path="/rss" element={page(<RssFeed />)} />
+                <Route path="/rss.xml" element={page(<RssFeed />)} />
+                <Route path="/admin/login" element={page(<AdminLogin />)} />
+                <Route path="/admin" element={page(<AdminLogin />)} />
+                <Route path="/admin/dashboard" element={page(<AdminDashboard />)} />
+                <Route path="/admin/blog" element={page(<AdminBlog />)} />
+                <Route path="/admin/pricing" element={page(<AdminPricing />)} />
+                <Route path="/admin/portfolio" element={page(<AdminPortfolio />)} />
+                <Route path="/admin/projects" element={page(<AdminProjects />)} />
+                <Route path="/admin/testimonials" element={page(<AdminTestimonials />)} />
+                <Route path="/admin/gallery" element={page(<AdminGallery />)} />
+                <Route path="/admin/book" element={page(<AdminBook />)} />
+                <Route path="/admin/messages" element={page(<AdminMessages />)} />
+                <Route path="/admin/media" element={page(<AdminMedia />)} />
+                <Route path="/admin/seo" element={page(<AdminSEO />)} />
+                <Route path="/admin/settings" element={page(<AdminSettings />)} />
+                <Route path="/admin/analytics" element={page(<AdminAnalytics />)} />
+                <Route path="/admin/about" element={page(<AdminAbout />)} />
+                <Route path="*" element={page(<NotFound />)} />
+              </Routes>
+            </Suspense>
+          </AdminAuthProvider>
+        </BrowserRouter>
+      </TooltipProvider>
+    </AuthProvider>
+  </ThemeProvider>
+);
 
 export default App;
