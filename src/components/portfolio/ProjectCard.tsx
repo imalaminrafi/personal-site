@@ -80,13 +80,13 @@ export default function ProjectCard({ project }: { project: PortfolioItem }) {
             data-ga-location={project.title}
             className="flex-1 inline-flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-xl bg-violet-600 hover:bg-violet-700 text-white text-xs font-bold transition-colors"
           >
-            <MonitorPlay className="w-3.5 h-3.5" /> Live Preview
+            <MonitorPlay className="w-3.5 h-3.5" /> {hasLivePreview ? "Live Preview" : "View Project"}
           </Link>
           <Link
             to={hasCaseStudy ? `/portfolio/${project.slug}#case-study` : `/portfolio/${project.slug}`}
             className="flex-1 inline-flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-xl bg-zinc-100 dark:bg-white/[0.06] text-zinc-800 dark:text-white text-xs font-bold border border-zinc-200 dark:border-white/[0.08] hover:bg-zinc-200 dark:hover:bg-white/[0.1] transition-colors"
           >
-            <BookOpen className="w-3.5 h-3.5" /> Case Study
+            <BookOpen className="w-3.5 h-3.5" /> {hasCaseStudy ? "Case Study" : "Project Details"}
           </Link>
         </div>
       </div>
