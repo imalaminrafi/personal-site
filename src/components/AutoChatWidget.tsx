@@ -20,7 +20,7 @@ const QUICK = ["What services do you offer?", "How much is a website?", "Where i
 
 function fallbackReply(q: string): string {
   const s = q.toLowerCase();
-  if (/facebook|youtube|linkedin|social|follow/.test(s))
+  if (/facebook|youtube channel|linkedin|social (links|profiles)|follow/.test(s))
     return `You can follow Alamin Rafi here — ${SOCIALS}. For a project enquiry, ${CONTACT}`;
   if (/maintenance|care plan|support|updates?|hosting/.test(s))
     return `Website maintenance starts at €99/month and can cover updates, security checks, backups and small changes, so you do not have to manage the site yourself. Tell Alamin what you need and he will confirm the exact scope: ${CONTACT}`;
@@ -30,7 +30,7 @@ function fallbackReply(q: string): string {
     return "Typical website timelines: Basic 5–7 days, Standard 7–10 days, Premium 10–14 days, depending on content and feedback speed. Share your deadline and Alamin will confirm what is realistic before you commit.";
   if (/automation|chatbot|workflow|ai agent|booking system|crm|lead/.test(s))
     return "Alamin builds practical AI automation for small businesses — for example website chat assistants, booking and enquiry handling, and workflows that cut repetitive admin and help you respond to leads faster. An AI chatbot add-on starts at +€250 on a website package. What task would you like to automate?";
-  if (/video|reel|short|editing|youtube content/.test(s))
+  if (/video|reel|short|editing|youtube/.test(s))
     return `Alamin creates and edits video content for social media and YouTube to help businesses explain their offer and win enquiries. See examples on YouTube (https://www.youtube.com/@alaminrafi), then send your idea for a quote: ${CONTACT}`;
   if (/seo|marketing|ads|google|social media|content/.test(s))
     return "Digital marketing services include SEO foundations, Google Business Profile setup, social media and content support — aimed at more calls, bookings and enquiries, not vanity metrics. Tell Alamin your business type and city in Europe and he will suggest the most useful first step.";
@@ -97,37 +97,31 @@ export default function AutoChatWidget() {
   return (
     <div className="fixed bottom-4 left-4 z-[70]" style={{ marginBottom: "env(safe-area-inset-bottom)" }}>
       {open && (
-        <div className="mb-3 flex h-[min(70dvh,520px)] w-[min(92vw,360px)] flex-col overflow-hidden rounded-2xl border border-border bg-card shadow-2xl">
-          <div className="flex items-center justify-between bg-primary px-4 py-3 text-primary-foreground">
-            <div>
-              <p className="text-sm font-semibold">Alamin Rafi — Assistant</p>
-              <p className="text-xs opacity-80">Typically replies instantly</p>
-            </div>
-            <button type="button" onClick={close} aria-label="Close chat" className="rounded-full p-1 hover:bg-white/20"><X className="h-5 w-5" /></button>
-          </div>
-          <div className="flex-1 space-y-2 overflow-y-auto p-3">
+        <section aria-label="Chat with Alamin Rafi" className="mb-3 flex w-[min(92vw,380px)] flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white text-slate-900 shadow-2xl dark:border-slate-700 dark:bg-slate-900 dark:text-white" style={{ height: "min(70dvh, 560px)" }}>
+          <header className="flex items-center justify-between bg-emerald-700 px-4 py-3 text-white">
+            <div><p className="font-semibold leading-tight">Chat with Alamin Rafi</p><p className="text-xs opacity-90">AI assistant · replies instantly</p></div>
+            <button type="button" onClick={close} aria-label="Close chat" className="flex h-11 w-11 items-center justify-center rounded-full hover:bg-white/20"><X size={22} /></button>
+          </header>
+          <div className="flex-1 space-y-3 overflow-y-auto px-4 py-3" aria-live="polite">
             {messages.map((m, i) => (
-              <div key={i} className={m.role === "user" ? "ml-auto w-fit max-w-[85%] rounded-2xl bg-primary px-3 py-2 text-sm text-primary-foreground" : "mr-auto w-fit max-w-[85%] whitespace-pre-wrap rounded-2xl bg-muted px-3 py-2 text-sm text-foreground"}>{m.content}</div>
+              <div key={i} className={m.role === "user" ? "ml-auto w-fit max-w-[85%] rounded-2xl rounded-br-sm bg-emerald-700 px-3 py-2 text-sm text-white" : "mr-auto w-fit max-w-[85%] whitespace-pre-wrap rounded-2xl rounded-bl-sm bg-slate-100 px-3 py-2 text-sm dark:bg-slate-800"}>{m.content}</div>
             ))}
-            {busy && <div className="mr-auto w-fit rounded-2xl bg-muted px-3 py-2 text-sm text-muted-foreground">Typing…</div>}
+            {busy && <p className="text-sm text-slate-500">Typing…</p>}
             <div ref={endRef} />
           </div>
-          <div className="flex flex-wrap gap-1.5 px-3 pb-2">
-            {QUICK.map((q) => (
-              <button key={q} type="button" onClick={() => void send(q)} className="rounded-full border border-border px-2.5 py-1 text-xs hover:bg-muted">{q}</button>
-            ))}
+          <div className="flex flex-wrap gap-2 px-3 pb-2">
+            {QUICK.map((q) => <button key={q} type="button" onClick={() => void send(q)} className="min-h-11 rounded-full border border-slate-300 px-3 py-2 text-xs dark:border-slate-600">{q}</button>)}
           </div>
-          <form onSubmit={onSubmit} className="flex items-center gap-2 border-t border-border p-2">
-            <input value={input} onChange={(e) => setInput(e.target.value)} placeholder="Ask about services or pricing…" aria-label="Chat message" className="min-w-0 flex-1 rounded-full border border-border bg-background px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-primary" />
-            <button type="submit" disabled={busy || !input.trim()} aria-label="Send message" className="rounded-full bg-primary p-2.5 text-primary-foreground disabled:opacity-50"><Send className="h-4 w-4" /></button>
+          <form onSubmit={onSubmit} className="flex items-center gap-2 border-t border-slate-200 p-3 dark:border-slate-700">
+            <label className="sr-only" htmlFor="auto-chat-input">Type your message</label>
+            <input id="auto-chat-input" value={input} onChange={(e) => setInput(e.target.value)} placeholder="Type your message…" className="min-h-11 min-w-0 flex-1 rounded-full border border-slate-300 bg-transparent px-4 text-sm outline-none focus:border-emerald-600 dark:border-slate-600" />
+            <button type="submit" disabled={busy || !input.trim()} aria-label="Send message" className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-emerald-700 text-white disabled:opacity-50"><Send size={18} /></button>
           </form>
-        </div>
+        </section>
       )}
-      {!open && (
-        <button type="button" onClick={() => setOpen(true)} aria-label="Open chat" className="flex items-center gap-2 rounded-full bg-primary px-4 py-3 text-sm font-semibold text-primary-foreground shadow-xl hover:opacity-90">
-          <MessageCircle className="h-5 w-5" /> Chat with us
-        </button>
-      )}
+      <button type="button" onClick={() => (open ? close() : setOpen(true))} aria-label={open ? "Close chat" : "Open chat"} className="flex min-h-12 items-center gap-2 rounded-full bg-emerald-700 px-5 py-3 font-semibold text-white shadow-xl hover:bg-emerald-800">
+        {open ? <X size={24} /> : <MessageCircle size={24} />}<span className="hidden sm:inline">{open ? "Close" : "Chat"}</span>
+      </button>
     </div>
   );
 }
