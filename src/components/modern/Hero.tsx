@@ -1,152 +1,56 @@
 import { Github, Linkedin, Twitter, Sparkles } from "lucide-react";
 
-/* ─── Social Link ───────────────────────────────────────────────────── */
-interface SocialLinkProps {
-  href: string;
-  label: string;
-  icon: React.ReactNode;
-}
-
+interface SocialLinkProps { href: string; label: string; icon: React.ReactNode; }
 function SocialLink({ href, label, icon }: SocialLinkProps) {
-  return (
-    <a
-      href={href}
-      target="_blank"
-      rel="noopener noreferrer"
-      aria-label={label}
-      title={label}
-      className="w-10 h-10 rounded-full bg-white/70 dark:bg-white/[0.06] backdrop-blur-md border border-[#E3D9C2] dark:border-white/10
-        flex items-center justify-center text-[#17352A] dark:text-white hover:text-[#177245] hover:border-[#177245]/40
-        transition-colors"
-    >
-      {icon}
-    </a>
-  );
+  return <a href={href} target="_blank" rel="noopener noreferrer" aria-label={label} title={label} className="flex h-11 w-11 items-center justify-center rounded-full border border-[#E3D9C2] bg-white/70 text-[#17352A] backdrop-blur-md transition-colors hover:border-[#177245]/40 hover:text-[#177245] dark:border-white/10 dark:bg-white/[0.06] dark:text-white">{icon}</a>;
 }
-
-/* ─── Floating particles (subtle, deterministic) ────────────────────── */
 const particles = [
-  { left: "6%",  size: 3, duration: "12s", delay: "0s",    drift: "14px" },
-  { left: "14%", size: 4, duration: "15s", delay: "1.6s",  drift: "-16px" },
-  { left: "23%", size: 3, duration: "11s", delay: "3.1s",  drift: "10px" },
-  { left: "31%", size: 2, duration: "14s", delay: "0.9s",  drift: "-12px" },
-  { left: "40%", size: 3, duration: "13s", delay: "4.4s",  drift: "18px" },
-  { left: "48%", size: 4, duration: "16s", delay: "2.2s",  drift: "-10px" },
-  { left: "56%", size: 2, duration: "12s", delay: "5.5s",  drift: "12px" },
-  { left: "64%", size: 3, duration: "15s", delay: "1.1s",  drift: "-18px" },
-  { left: "72%", size: 4, duration: "13s", delay: "3.8s",  drift: "10px" },
-  { left: "79%", size: 3, duration: "14s", delay: "0.4s",  drift: "-14px" },
-  { left: "86%", size: 2, duration: "12s", delay: "2.9s",  drift: "16px" },
-  { left: "93%", size: 3, duration: "16s", delay: "4.9s",  drift: "-8px" },
+  { left: "6%", size: 3, duration: "12s", delay: "0s", drift: "14px" },
+  { left: "14%", size: 4, duration: "15s", delay: "1.6s", drift: "-16px" },
+  { left: "23%", size: 3, duration: "11s", delay: "3.1s", drift: "10px" },
+  { left: "31%", size: 2, duration: "14s", delay: "0.9s", drift: "-12px" },
+  { left: "40%", size: 3, duration: "13s", delay: "4.4s", drift: "18px" },
+  { left: "48%", size: 4, duration: "16s", delay: "2.2s", drift: "-10px" },
+  { left: "56%", size: 2, duration: "12s", delay: "5.5s", drift: "12px" },
+  { left: "64%", size: 3, duration: "15s", delay: "0.4s", drift: "-14px" },
+  { left: "72%", size: 4, duration: "11s", delay: "3.8s", drift: "16px" },
+  { left: "80%", size: 2, duration: "14s", delay: "1.9s", drift: "-18px" },
+  { left: "87%", size: 3, duration: "13s", delay: "2.7s", drift: "10px" },
+  { left: "94%", size: 4, duration: "16s", delay: "4.9s", drift: "-12px" },
 ];
-
-/* ─── Main Hero ─────────────────────────────────────────────────────── */
 export default function ModernHeroVisual() {
   return (
-    <section className="relative w-full min-h-screen flex items-center justify-center overflow-hidden pt-20 bg-[#FFF8EC] dark:bg-[#0C1F18]">
-
-      {/* ─── Subdued background image (kept as subtle texture) ─── */}
-      <div className="absolute inset-0 z-0 opacity-[0.14]">
-        <picture>
-          <source type="image/avif" srcSet="/5.avif" sizes="100vw" />
-          <source type="image/webp" srcSet="/5-800.webp 800w, /5.webp 1536w" sizes="100vw" />
-          <img
-            src="/5.png"
-            alt="Alamin Rafi - AI & Digital Strategy"
-            className="w-full h-full object-cover object-center"
-            loading="eager"
-            fetchPriority="high"
-            width={1536}
-            height={1024}
-          />
-        </picture>
+    <section className="relative flex min-h-[100dvh] flex-col items-center justify-center overflow-x-clip bg-[#FFF8EC] px-4 pb-24 pt-32 text-center dark:bg-[#0C1F18] sm:px-6">
+      <img src="/alamin-rafi-ai-digital-strategy.webp" alt="Alamin Rafi - AI & Digital Strategy" width={160} height={160} fetchPriority="high" decoding="async" className="pointer-events-none absolute left-1/2 top-1/2 h-40 w-40 -translate-x-1/2 -translate-y-1/2 select-none rounded-full object-cover opacity-[0.07]" />
+      <div aria-hidden="true" className="pointer-events-none absolute inset-0">
+        <div className="absolute left-1/2 top-1/2 h-[700px] w-[700px] max-w-[150vw] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#177245]/[0.06] blur-[120px] dark:bg-[#2ECC71]/[0.05]" />
+        <div className="absolute -left-40 top-1/4 h-[420px] w-[420px] rounded-full bg-[#E8B54D]/[0.12] blur-[100px] dark:bg-[#E8B54D]/[0.04]" />
+        <div className="absolute -right-40 bottom-0 h-[420px] w-[420px] rounded-full bg-[#177245]/[0.10] blur-[100px]" />
+        {particles.map((p, i) => <span key={i} className="hero-particle" style={{ left: p.left, width: p.size, height: p.size, animationDuration: p.duration, animationDelay: p.delay, ["--drift" as string]: p.drift }} />)}
       </div>
-
-      {/* Navy overlay + subtle grid */}
-      <div className="absolute inset-0 z-0 bg-[#FFF8EC] dark:bg-[#0C1F18]/70" />
-      <div className="absolute inset-0 z-0 hero-grid-texture opacity-50" />
-
-      {/* Static subtle gradient (mobile) — replaces animated effects */}
-      <div className="absolute inset-0 z-0 sm:hidden bg-gradient-to-b from-[#FFF8EC]/95 via-[#FFF8EC]/85 to-[#FFF8EC] dark:from-[#0C1F18]/95 dark:via-[#0C1F18]/90 dark:to-[#0C1F18]" />
-
-      {/* Soft gold glow orbs */}
-      <div className="hero-glow-orb w-[28rem] h-[28rem] -top-32 left-1/2 -translate-x-1/2" />
-      <div className="hero-glow-orb w-80 h-80 bottom-0 right-8" style={{ animationDelay: "2.2s" }} />
-
-      {/* Floating particles */}
-      {particles.map((p, i) => (
-        <span
-          key={i}
-          className="hero-particle"
-          style={{
-            left: p.left,
-            width: p.size,
-            height: p.size,
-            "--duration": p.duration,
-            "--delay": p.delay,
-            "--drift": p.drift,
-          } as React.CSSProperties}
-        />
-      ))}
-
-      {/* ─── Centered Content ─── */}
-      <div className="relative z-10 w-full max-w-5xl mx-auto px-6 py-20 text-center">
-
-        <div className="gold-eyebrow mb-6 sm:mb-8">
-          <Sparkles className="w-3.5 h-3.5" />
-          For European Small Businesses
+      <div className="relative z-10 mx-auto w-full max-w-5xl">
+        <div className="hero-fade-up mb-8 inline-flex max-w-full items-center gap-2 rounded-full border border-[#177245]/25 bg-[#177245]/[0.06] px-4 py-2 text-[11px] font-semibold uppercase tracking-[0.18em] text-[#145A36] dark:border-[#2ECC71]/30 dark:bg-[#2ECC71]/10 dark:text-[#7DE6AC] sm:text-xs" style={{ animationDelay: "0.05s" }}>
+          <Sparkles size={14} className="shrink-0" /> Alamin Rafi · For European Small Businesses
         </div>
-
-        <h1 className="text-[32px] leading-[1.15] sm:text-6xl lg:text-7xl sm:leading-[1.08] font-black text-[#17352A] dark:text-white tracking-tight mb-5 sm:mb-6 drop-shadow-xl">
-          AI automation, websites and video for{" "}
-          <span className="bg-gradient-to-r from-[#177245] to-[#4FA876] bg-clip-text text-transparent">
-            European small businesses
-          </span>{" "}
-          <span className="hidden sm:inline"></span>
+        <h1 className="hero-fade-up mx-auto max-w-4xl text-[2.35rem] font-semibold leading-[1.08] tracking-tight text-[#10261C] dark:text-white sm:text-6xl lg:text-7xl" style={{ animationDelay: "0.15s", textShadow: "0 2px 24px rgba(16,38,28,0.10)" }}>
+          AI automation, websites and video for <span className="bg-gradient-to-r from-[#145A36] via-[#1E9E57] to-[#57B87E] bg-clip-text text-transparent dark:from-[#4ADE80] dark:via-[#2ECC71] dark:to-[#A7F3C5]">European small businesses</span>
         </h1>
-
-        {/* Mobile subheadline (max 3 lines) */}
-        <p className="sm:hidden text-[#42564A] dark:text-zinc-200 text-base leading-[1.6] max-w-xs mx-auto mb-8 font-medium">
-          AI automation, websites, digital marketing and video — practical growth support for European small businesses.
-        </p>
-
-        {/* Desktop subheadline */}
-        <p className="hidden sm:block text-[#42564A] dark:text-zinc-200 text-lg sm:text-xl leading-relaxed max-w-2xl mx-auto mb-12 drop-shadow-sm font-medium">
+        <p className="hero-fade-up mx-auto mt-7 max-w-2xl text-base leading-relaxed text-[#40534A] dark:text-white/70 sm:text-xl" style={{ animationDelay: "0.3s" }}>
           I help European small businesses save time and win customers with AI automation, fast websites, digital marketing and video content — without agency overhead.
         </p>
-
-        <div className="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-5">
-          <a href="#contact" className="btn-gold w-full sm:w-auto px-10 py-4 text-base rounded-lg">
-            Work With Me
-          </a>
-          <a href="#services" className="btn-gold-outline w-full sm:w-auto px-10 py-4 text-base rounded-lg">
-            See My Services
-          </a>
+        <div className="hero-fade-up mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row sm:gap-4" style={{ animationDelay: "0.45s" }}>
+          <a href="/contact" className="inline-flex min-h-12 w-full items-center justify-center rounded-full bg-[#145A36] px-8 py-3.5 text-base font-semibold text-white shadow-lg shadow-[#145A36]/20 transition hover:bg-[#0F4A2C] sm:w-auto">Work With Me</a>
+          <a href="#services" className="inline-flex min-h-12 w-full items-center justify-center rounded-full border border-[#177245]/40 bg-white/60 px-8 py-3.5 text-base font-semibold text-[#145A36] backdrop-blur transition hover:border-[#177245] hover:bg-white dark:border-white/25 dark:bg-white/5 dark:text-white dark:hover:bg-white/10 sm:w-auto">See My Services</a>
         </div>
-
-        {/* Mobile trust stats */}
-        <div className="sm:hidden mt-10 grid grid-cols-3 max-w-sm mx-auto">
-          <div className="text-center">
-            <p className="text-[22px] font-bold text-white leading-none">AI</p>
-            <p className="text-[#94A3B8] text-xs mt-1.5">Automation</p>
-          </div>
-          <div className="text-center border-x border-[#3A4658]">
-            <p className="text-[22px] font-bold text-white leading-none">Web</p>
-            <p className="text-[#94A3B8] text-xs mt-1.5">Websites</p>
-          </div>
-          <div className="text-center">
-            <p className="text-[22px] font-bold text-white leading-none">Video</p>
-            <p className="text-[#94A3B8] text-xs mt-1.5">& Marketing</p>
-          </div>
-        </div>
-
-        {/* Socials (desktop) */}
-        <div className="hidden sm:flex mt-16 items-center justify-center gap-4">
-          <SocialLink href="https://github.com/imalaminrafi" label="GitHub" icon={<Github className="w-5 h-5" />} />
-          <SocialLink href="https://www.linkedin.com/in/imalaminrafi/" label="LinkedIn" icon={<Linkedin className="w-5 h-5" />} />
-          <SocialLink href="https://x.com/imalaminrafi" label="Twitter" icon={<Twitter className="w-5 h-5" />} />
+        <div className="hero-fade-up mt-10 flex items-center justify-center gap-3" style={{ animationDelay: "0.6s" }}>
+          <SocialLink href="https://github.com/imalaminrafi" label="GitHub" icon={<Github size={18} />} />
+          <SocialLink href="https://www.linkedin.com/in/imalaminrafi" label="LinkedIn" icon={<Linkedin size={18} />} />
+          <SocialLink href="https://x.com/imalaminrafi" label="Twitter" icon={<Twitter size={18} />} />
         </div>
       </div>
-    <div className="hero-dog" aria-hidden="true"><svg viewBox="0 0 120 72" role="presentation"><g className="dog-bob"><path className="dog-tail" d="M24 34 Q8 28 9 14" fill="none" stroke="#8a4f2a" strokeWidth="6" strokeLinecap="round"/><g className="dog-leg dog-leg-b"><rect x="34" y="46" width="7" height="17" rx="3.5" fill="#8a4f2a"/><ellipse cx="39" cy="63" rx="6" ry="3" fill="#8a4f2a"/></g><g className="dog-leg"><rect x="72" y="46" width="7" height="17" rx="3.5" fill="#8a4f2a"/><ellipse cx="77" cy="63" rx="6" ry="3" fill="#8a4f2a"/></g><rect x="20" y="27" width="64" height="25" rx="12.5" fill="#b06a3b"/><ellipse cx="52" cy="46" rx="24" ry="7" fill="#d99a63" opacity=".75"/><ellipse cx="40" cy="35" rx="11" ry="6" fill="#8a4f2a" opacity=".45"/><g className="dog-leg"><rect x="27" y="46" width="7" height="17" rx="3.5" fill="#b06a3b"/><ellipse cx="32" cy="63" rx="6" ry="3" fill="#b06a3b"/></g><g className="dog-leg dog-leg-b"><rect x="79" y="46" width="7" height="17" rx="3.5" fill="#b06a3b"/><ellipse cx="84" cy="63" rx="6" ry="3" fill="#b06a3b"/></g><circle cx="88" cy="26" r="16" fill="#b06a3b"/><ellipse cx="103" cy="32" rx="12" ry="8" fill="#d99a63"/><path className="dog-tongue" d="M100 39 q1 10 6 10 q5 0 3-10 z" fill="#f28ba8"/><ellipse className="dog-ear" cx="79" cy="31" rx="7" ry="15" fill="#7c4525" transform="rotate(12 79 31)"/><path d="M76 38 q7 6 15 3" fill="none" stroke="#177245" strokeWidth="5" strokeLinecap="round"/><circle cx="91" cy="22" r="2.6" fill="#241611"/><circle cx="92" cy="21" r=".9" fill="#fff"/><circle cx="113" cy="30" r="3.4" fill="#241611"/><path d="M104 36 q4 3 8 1" fill="none" stroke="#7c4525" strokeWidth="1.8" strokeLinecap="round"/><circle cx="98" cy="29" r="3" fill="#f2b8a0" opacity=".8"/></g></svg></div></section>
+      <div aria-hidden="true" className="hero-scroll-cue absolute bottom-8 left-1/2 z-10 -translate-x-1/2">
+        <div className="flex h-9 w-6 items-start justify-center rounded-full border-2 border-[#145A36]/35 p-1.5 dark:border-white/30"><div className="hero-scroll-dot h-2 w-1 rounded-full bg-[#145A36]/60 dark:bg-white/60" /></div>
+      </div>
+    </section>
   );
 }
