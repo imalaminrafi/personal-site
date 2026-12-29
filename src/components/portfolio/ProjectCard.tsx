@@ -6,7 +6,7 @@ import StarRating from "./StarRating";
 
 export default function ProjectCard({ project }: { project: PortfolioItem }) {
   const avg = getAverageRating(project);
-  const hasCaseStudy = Boolean(project.caseStudy?.challenge || project.caseStudy?.results?.length);
+  const hasCaseStudy = Boolean(project.caseStudy?.challenge || project.caseStudy?.results?.length); const hasLivePreview = Boolean(project.liveUrl?.trim());
 
   return (
     <article className="group bg-white dark:bg-[#162032] rounded-2xl overflow-hidden border border-zinc-200 dark:border-white/[0.08] shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col h-full">
@@ -75,18 +75,18 @@ export default function ProjectCard({ project }: { project: PortfolioItem }) {
         {/* Actions */}
         <div className="flex gap-2.5 mt-auto">
           <Link
-            to={`/portfolio/${project.slug}#live-preview`}
+            to={hasLivePreview ? `/portfolio/${project.slug}#live-preview` : `/portfolio/${project.slug}`}
             data-ga="portfolio_button_click"
             data-ga-location={project.title}
             className="flex-1 inline-flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-xl bg-violet-600 hover:bg-violet-700 text-white text-xs font-bold transition-colors"
           >
-            <MonitorPlay className="w-3.5 h-3.5" /> Live Preview
+            <MonitorPlay className="w-3.5 h-3.5" /> {hasLivePreview ? "Live Preview" : "View Project"}
           </Link>
           <Link
-            to={`/portfolio/${project.slug}#case-study`}
+            to={hasCaseStudy ? `/portfolio/${project.slug}#case-study` : `/portfolio/${project.slug}`}
             className="flex-1 inline-flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-xl bg-zinc-100 dark:bg-white/[0.06] text-zinc-800 dark:text-white text-xs font-bold border border-zinc-200 dark:border-white/[0.08] hover:bg-zinc-200 dark:hover:bg-white/[0.1] transition-colors"
           >
-            <BookOpen className="w-3.5 h-3.5" /> Case Study
+            <BookOpen className="w-3.5 h-3.5" /> {hasCaseStudy ? "Case Study" : "Project Details"}
           </Link>
         </div>
       </div>
