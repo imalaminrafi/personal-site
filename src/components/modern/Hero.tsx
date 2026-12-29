@@ -21,7 +21,7 @@ const particles = [
 export default function ModernHeroVisual() {
   return (
     <section className="relative flex min-h-[100dvh] flex-col items-center justify-center overflow-x-clip bg-[#FFF8EC] px-4 pb-24 pt-32 text-center dark:bg-[#0C1F18] sm:px-6">
-      <img src="/alamin-rafi-ai-digital-strategy.webp" alt="Alamin Rafi - AI & Digital Strategy" width={160} height={160} fetchPriority="high" decoding="async" className="pointer-events-none absolute left-1/2 top-1/2 h-40 w-40 -translate-x-1/2 -translate-y-1/2 select-none rounded-full object-cover opacity-[0.07]" />
+    
       <div aria-hidden="true" className="pointer-events-none absolute inset-0">
         <div className="absolute left-1/2 top-1/2 h-[700px] w-[700px] max-w-[150vw] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#177245]/[0.06] blur-[120px] dark:bg-[#2ECC71]/[0.05]" />
         <div className="absolute -left-40 top-1/4 h-[420px] w-[420px] rounded-full bg-[#E8B54D]/[0.12] blur-[100px] dark:bg-[#E8B54D]/[0.04]" />
