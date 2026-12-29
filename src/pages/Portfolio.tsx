@@ -9,20 +9,20 @@ import { trackPortfolioView } from "@/utils/analytics";
 import { cn } from "@/lib/utils";
 
 export default function PortfolioPage() {
-  const [category, setCategory] = useState("All");
+  const [category, setCategory] = useState("All Works");
 
   useEffect(() => {
     window.scrollTo(0, 0);
     trackPortfolioView("all");
   }, []);
 
-  const projects = useMemo(() => {
+  const allProjects = useMemo(() => {
     const list = loadPortfolio().sort((a, b) => {
       if (a.featured !== b.featured) return a.featured ? -1 : 1;
       return a.order - b.order;
     });
-    return category === "All" ? list : list.filter((p) => p.category === category);
-  }, [category]);
+    return list;
+  }, []); const categories = ["All Works", ...CATEGORIES.filter((c) => c !== "All" && allProjects.some((p) => p.category === c)), ...Array.from(new Set(allProjects.map((p) => p.category))).filter((c) => c && !CATEGORIES.includes(c))]; const projects = category === "All Works" ? allProjects : allProjects.filter((p) => p.category === category);
 
   return (
     <div className="min-h-screen bg-white dark:bg-[#0F172A]">
@@ -48,7 +48,7 @@ export default function PortfolioPage() {
 
           {/* Category filter */}
           <div className="flex flex-wrap gap-2 mb-10">
-            {CATEGORIES.map((c) => (
+            {categories.map((c) => (
               <button
                 key={c}
                 onClick={() => setCategory(c)}
